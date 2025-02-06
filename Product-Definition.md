@@ -22,6 +22,10 @@ Companies wishing to become new clients of Pagui will undergo an automated valid
    - **4.2 Accepted** → Connect to the TusDatos.co API for verification and background storage
 3. **Interaction closure** (farewell)
 
+
+![image](https://github.com/user-attachments/assets/e2bcfefb-104d-4c6f-9256-9520dc9446d2)
+
+
 # Section 2. Background Exploration and Similar Applications
 
 ## 2.2 Background Exploration and Similar Applications

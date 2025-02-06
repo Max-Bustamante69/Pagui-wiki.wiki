@@ -34,7 +34,7 @@ Companies wishing to become new clients of Pagui will undergo an automated valid
 | Nubank | Nequi | Mercado Libre |
 |--------|-------|---------------|
 | [Nubank](https://nu.com.co/) | [Nequi](https://www.nequi.com.co/) | [Mercado Libre](https://www.mercadolibre.com/) |
-| ![Nubank UI](https://dfsud.com/dfsud/site/artic/20241112/imag/foto_0000000220241112085901/nubank_brasil.jpg) | ![Nequi UI](https://ayuda.nequi.com.co/hc/article_attachments/24301634946829) | ![Mercado Libre UI](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Mercado_Libre_Logo.svg/2560px-Mercado_Libre_Logo.svg.png) |
+| ![Nubank UI](https://dfsud.com/dfsud/site/artic/20241112/imag/foto_0000000220241112085901/nubank_brasil.jpg) | ![Nequi UI](https://ayuda.nequi.com.co/hc/article_attachments/24301634946829) | ![Mercado Libre UI](https://http2.mlstatic.com/storage/developers-site-cms-admin/CDV_ML/279000731583-210607-mla-mcl-como-validar-la-identidad-de-tu-empresa-paso-a-paso-card-01.png) |
 | Nubank is a digital bank that offers financial services such as credit cards, savings accounts, insurance, and loans. | Nequi is a Colombian digital wallet and financial platform that enables banking transactions from a smartphone. | Mercado Libre is a leading e-commerce platform in Latin America that allows users to buy, sell, and pay for products and services online. It verifies users through identity documents and facial recognition for security and fraud prevention. |
 
 

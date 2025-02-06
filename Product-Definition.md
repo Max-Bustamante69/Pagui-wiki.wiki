@@ -31,11 +31,12 @@ Companies wishing to become new clients of Pagui will undergo an automated valid
 ## 2.2 Background Exploration and Similar Applications
 
 **Examples of registration flows:**
-| Nubank | Nequi | Lulo Bank |
-|--------|-------|-----------|
-| [Nubank](https://nu.com.co/) | [Nequi](https://www.nequi.com.co/) | [Lulo Bank](https://www.lulobank.com/) |
-| ![Nubank UI](https://dfsud.com/dfsud/site/artic/20241112/imag/foto_0000000220241112085901/nubank_brasil.jpg) | ![Nequi UI](https://ayuda.nequi.com.co/hc/article_attachments/24301634946829) | ![Lulo UI](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk03HoZctO54zdaAObeznlkS6tnGAAsHf9ow&s) |
- | Nubank is a digital bank that offers financial services such as credit cards, savings accounts, insurance, and loans. | Nequi is a Colombian digital wallet and financial platform that enables banking transactions from a smartphone. | Lulo Bank is a Colombian digital bank that offers financial services such as debit cards, credit options, and savings tools. |
+| Nubank | Nequi | Mercado Libre |
+|--------|-------|---------------|
+| [Nubank](https://nu.com.co/) | [Nequi](https://www.nequi.com.co/) | [Mercado Libre](https://www.mercadolibre.com/) |
+| ![Nubank UI](https://dfsud.com/dfsud/site/artic/20241112/imag/foto_0000000220241112085901/nubank_brasil.jpg) | ![Nequi UI](https://ayuda.nequi.com.co/hc/article_attachments/24301634946829) | ![Mercado Libre UI](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Mercado_Libre_Logo.svg/2560px-Mercado_Libre_Logo.svg.png) |
+| Nubank is a digital bank that offers financial services such as credit cards, savings accounts, insurance, and loans. | Nequi is a Colombian digital wallet and financial platform that enables banking transactions from a smartphone. | Mercado Libre is a leading e-commerce platform in Latin America that allows users to buy, sell, and pay for products and services online. It verifies users through identity documents and facial recognition for security and fraud prevention. |
+
 
 
 **Potential KYC Providers:**

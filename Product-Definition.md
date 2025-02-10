@@ -6,6 +6,17 @@
 
 **Solution:** A user validation system integrating KYC verification with Didit.me and automated background detection with the provider TusDatos.co.
 
+
+| **Name**              | **Contact**                | **Role**                           |
+|-----------------------|---------------------------|------------------------------------|
+| David Alonzo Alzate  | david@pagui.co            | Product Owner                     |
+| Maximiliano Bustamante | mbustamang@eafit.edu.co   | Scrum Master                      |
+| Valeria Hornung      | vvhornung@eafit.edu.co    | Developer - Front-end & Mockups   |
+| Ceyni Beltrán        | cpbeltranh@eafit.edu.co   | Developer - Front-end & Testing   |
+| Johan Esteban Mesa   | jemesav@eafit.edu.co      | Developer - Infrastructure        |
+| Santiago Henao Ramírez | shenaor4@eafit.edu.co    | Developer - Backend               |
+| Juan Manuel Garzón   | jmgarzonv@eafit.edu.co    | DevOps                             |
+
 ## 1.3 Target Audience and Context
 
 Companies wishing to become new clients of Pagui will undergo an automated validation system for document and background verification.

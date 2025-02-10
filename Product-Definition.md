@@ -6,6 +6,8 @@
 
 **Solution:** A user validation system integrating KYC verification with Didit.me and automated background detection with the provider TusDatos.co.
 
+## 1.2 Contributors and Roles
+
 
 | **Name**              | **Contact**                | **Role**                           |
 |-----------------------|---------------------------|------------------------------------|

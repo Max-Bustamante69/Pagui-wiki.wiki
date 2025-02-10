@@ -51,7 +51,49 @@ Companies wishing to become new clients of Pagui will undergo an automated valid
 | **PostgreSQL** | The database management system used for storing user data. |
 | **Azure** | The cloud service provider for hosting and computing resources. |
 
-# Section 2. Background Exploration and Similar Applications
+
+# Section 2. Needs Determination  
+
+For the requirements elicitation process, we conducted multiple sessions using different techniques to gather insights from stakeholders.  
+
+---
+
+## Session #1, 06/02/2025  
+
+**Technical Description Used:** Interview  
+**Record (Evidence):** Excalidraw Screenshots
+**Conflicts Presented:** None  
+**Topic Discussed in the Session:** In-depth Contextualization of the Application  
+**Participants in the Session:** All project members  
+
+![image](https://github.com/user-attachments/assets/f0b6c520-08cf-413c-bcec-a41bd35d3fdb)
+![image](https://github.com/user-attachments/assets/afa2cc90-9765-41e0-81d6-3288dd139730)
+![image](https://github.com/user-attachments/assets/f0decf1f-e4ec-4b23-b2e8-0decbba449fe)
+![image](https://github.com/user-attachments/assets/67fd920a-3de8-4096-a77b-663853f18644)
+![image](https://github.com/user-attachments/assets/40842821-9b7c-48be-bb9f-71c63cd19478)
+
+
+---
+
+## Session #2, 10/02/2025  
+
+**Technical Description Used:** Brainstorming (SAFARI Method)  
+**Record (Evidence):** Notes and Miro Board Screenshots  
+**Conflicts Presented:**  
+- Difficulty in aligning different perspectives on the main user flow.  
+- Some disagreements regarding the most critical features for the MVP.  
+
+**Topic Discussed in the Session:** Identification of key functionalities and user experience flow.  
+**Participants in the Session:**  
+- Maximiliano Bustamante  
+- Valeria Hornung  
+- Ceyni Beltrán  
+- Santiago Henao Ramírez  
+
+![image](https://github.com/user-attachments/assets/8ba5390e-b22b-4a30-98b1-8028d4d23693)
+
+
+---
 
 ## 2.1 Examples of Registration Flows
 

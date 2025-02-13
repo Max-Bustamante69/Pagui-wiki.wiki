@@ -1,1 +1,100 @@
-A
+# BACKEND BASE DOCUMENT
+
+## Revision: 1.0
+
+### CHANGE HISTORY
+
+| Date       | Description            | Created by                     | Revision |
+|------------|------------------------|--------------------------------|----------|
+| 11-02-2025    | Document creation      | Johan Esteban Mesa, Santiago Henao, Juan Manuel Garzon | 1.0      |
+
+---
+
+# CONTENTS
+
+## 1. SCOPE
+
+The system will provide an automated process for identity validation and background verification for companies wishing to become clients of Pagui. It will integrate external services such as **Didit.me** for KYC validation and **TusDatos.co** for background checks. The system's scalability and modularity will be ensured through an **MVC-based architecture**.
+
+---
+
+## 2. TECHNOLOGIES USED
+
+- **Programming Languages:** JavaScript, Python
+- **Backend Framework:** Django Rest Framework (DRF) for building RESTful APIs.
+- **Frontend Framework:** React for user interaction and data input.
+- **Database:** PostgreSQL for structured data storage.
+- **External Services:**
+  - **Didit.me** for identity verification (KYC).
+  - **TusDatos.co** for background checks.
+- **Cloud Deployment:** Azure.
+- **Authentication & Authorization:** JWT with Django Rest Framework Simple JWT.
+
+---
+
+## 3. ARCHITECTURAL AND STRUCTURAL ASPECTS
+
+### **Application Type:**
+- Web / Mobile
+
+### **Architectural Style:**
+- **Model-View-Controller (MVC)**
+
+MVC provides a modular, scalable, and secure architecture that effectively integrates external APIs like **Didit.me** and **TusDatos.co**. By separating data logic, presentation, and application control, MVC ensures an organized and maintainable structure where changes in one layer do not directly affect others.
+
+### **Technical Aspects**
+- Database managed in **PostgreSQL**.
+- Integration with **Didit.me** for identity validation.
+- Integration with **TusDatos.co** for background checks.
+- Hosting and deployment on **Azure**.
+
+### **Project Structure**
+
+```bash
+backend/
+│── manage.py
+│── config/  # Global project configuration
+│── apps/
+│   ├── users/  # User management
+│   ├── verification/  # Verification module
+│   ├── api/  # Main endpoints
+│   ├── core/  # Shared utilities and logic
+│── requirements.txt  # Project dependencies
+│── Dockerfile  # Container configuration
+```
+
+---
+
+## 4. LOGICAL VIEW - CLASS DIAGRAM
+
+A detailed class diagram will be presented, illustrating the relationships between key software components, including user models, validations, integration services, and data flow.
+
+![image](https://github.com/user-attachments/assets/609c536c-1315-475f-9006-256676cf780e)
+
+
+---
+
+## 5. LOGICAL VIEW - ENTITY-RELATIONSHIP DIAGRAM (DATA MODEL)
+
+An entity-relationship diagram will be included to represent the database structure, relationships, and key constraints.
+
+![image](https://github.com/user-attachments/assets/0243f062-f99d-47ac-b78b-fd9df1273487)
+
+
+
+---
+
+## 6. PHYSICAL VIEW - ARCHITECTURE MODEL (C4, COMPONENTS, DEPLOYMENT)
+
+A system architecture model will be generated using the **C4 methodology**, providing views of the system components, their relationships, and the cloud deployment strategy.
+
+
+
+![image](https://github.com/user-attachments/assets/64fad4b5-8f93-4474-806b-ff9409fd162b)
+
+![image](https://github.com/user-attachments/assets/f28a3f8f-6ff9-4164-96fb-043b6ca2306f)
+
+![image](https://github.com/user-attachments/assets/75df3c5b-b40c-4470-89e9-4c2e35f6c0f2)
+
+
+---

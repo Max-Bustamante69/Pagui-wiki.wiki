@@ -113,11 +113,73 @@ For the requirements elicitation process, we conducted multiple sessions using d
 
 - **TusDatos.co**
 
-# Section 3. Technologies Used
+# Section 3. User Story Mapping and Product Backlog
 
-- **Language:** English
-- **Front-end:** React
-- **Back-end:** Django
-- **Database:** PostgreSQL
-- **Cloud:** Azure
-- **Project Management:** GitHub Projects
+## 3.1 Story Mapping
+
+**User Story Mapping for the Application:**  
+![image](https://github.com/user-attachments/assets/bf156c25-faa0-42d7-ab68-2864a0b51c40)
+
+
+## 3.2 Product Backlog
+
+**Product Backlog with User Stories:**  
+![image](https://github.com/user-attachments/assets/f8996b58-e430-4e20-b47d-5174473a8cc2)
+
+# Section 4. Sprint Backlog
+
+**Sprint Backlog for the First Sprint:**  
+
+### SPRINT 1:
+![image](https://github.com/user-attachments/assets/54939f80-2fce-41fe-8c79-d901130541a5)
+
+### SPRINT 2:
+![image](https://github.com/user-attachments/assets/197f9110-c2cb-40bc-85a0-cd505f82bf9a)
+
+
+Each User Story contains:
+- **Acceptance Criteria**
+- **Assigned Developer**
+- **Specific Tasks to Complete the Story**
+
+# Section 5. Prototypes/Mockups
+
+For each process identified, the corresponding screen design is provided.
+
+### Welcome
+![image](https://github.com/user-attachments/assets/3638633b-010a-4b24-8042-c411eaab4c16)
+
+### Terms & Conditions
+![image](https://github.com/user-attachments/assets/896727e3-c274-43ef-ac9b-f480a91dd5e6)
+
+### Data form
+![image](https://github.com/user-attachments/assets/9c930d3e-6ee8-4331-a9d9-921745639075)
+
+
+### Data form Results
+![image](https://github.com/user-attachments/assets/5f7ca82f-14de-4ccf-a12b-b81244db698b)
+
+### Success - variant 1
+![image](https://github.com/user-attachments/assets/4e5c2dfc-70c6-4349-8127-528b5ff80228)
+
+### Success - variant 2
+![image](https://github.com/user-attachments/assets/360fc6c1-2eb9-4384-9c2c-48c57ccbfc2e)
+
+
+### Error
+![image](https://github.com/user-attachments/assets/1e65b99a-43b3-4291-9f35-4a1e8dc2beab)
+
+
+
+# Section 6. Prototype Acceptance Testing
+
+The first four columns are completed based on the defined User Stories. The last three columns will be filled in by the stakeholders during validation.
+
+### User Stories containing all acceptance criteria / testing cases
+https://docs.google.com/spreadsheets/d/1nNZyC1btNK8uTLtVo79boFaXLHJO-DpT/edit?usp=sharing&ouid=116330606489822067154&rtpof=true&sd=true
+
+### Prototype Demo
+[![Prototype](https://github.com/user-attachments/assets/893665c6-88e8-4e7d-a6cc-97385fe87d5b)](https://youtu.be/r_C2nlOJ6Oo)
+
+
+

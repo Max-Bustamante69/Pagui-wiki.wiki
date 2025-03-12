@@ -1,6 +1,6 @@
 ---
 
-## **Plan de Negocio - Pagui**
+#### **Plan de Negocio - Pagui**
 
 ## **Resumen Ejecutivo**
 ### **Descripción del Negocio**  

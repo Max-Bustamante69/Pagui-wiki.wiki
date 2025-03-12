@@ -83,7 +83,7 @@ Pagui permite a los comercios ofrecer opciones de pago diferido sin fricciones, 
 <!--StartFragment--><html><head></head><body><h1>Plan de Negocio - Pagui</h1>
 <h2>Implementación</h2>
 <h3>📅 Cronograma</h3>
-<p>Se ha diseñado un cronograma detallado que abarca las fases clave del desarrollo y expansión de <strong>Pagui</strong>. Se han identificado hitos fundamentales, asignando plazos realistas con base en los recursos disponibles y las proyecciones de crecimiento.</p>
+<p>Cronograma detallado de las fases clave del desarrollo y expansión de <strong>Pagui</strong>. Se han identificado hitos fundamentales, asignando plazos realistas con base en los recursos disponibles y las proyecciones de crecimiento.</p>
 
 Fase | Actividad | Plazo Estimado | Hito Clave
 -- | -- | -- | --
@@ -95,6 +95,5 @@ Fase 5: Expansión Regional | Expansión a otros países de LATAM. | 12-18 meses
 
 
 <hr>
-<p>Este documento cubre la implementación detallada del plan de negocio de <strong>Pagui</strong>. 🚀</p></body></html><!--EndFragment-->
 </body>
 </html>

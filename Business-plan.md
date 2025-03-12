@@ -79,4 +79,22 @@ Pagui permite a los comercios ofrecer opciones de pago diferido sin fricciones, 
 - **Madurez:** Integración con más actores del ecosistema financiero.  
 
 ---
+<html><body>
+<!--StartFragment--><html><head></head><body><h1>Plan de Negocio - Pagui</h1>
+<h2>Implementación</h2>
+<h3>📅 Cronograma</h3>
+<p>Se ha diseñado un cronograma detallado que abarca las fases clave del desarrollo y expansión de <strong>Pagui</strong>. Se han identificado hitos fundamentales, asignando plazos realistas con base en los recursos disponibles y las proyecciones de crecimiento.</p>
 
+Fase | Actividad | Plazo Estimado | Hito Clave
+-- | -- | -- | --
+Fase 1: Desarrollo | Ajustes y mejoras en la plataforma BNPL. | 3 meses | Plataforma lista para pruebas.
+Fase 2: Pruebas Piloto | Implementación con comercios seleccionados. | 4 meses | Primera adopción en comercios.
+Fase 3: Expansión Local | Captación de más comercios y usuarios. | 6 meses | 100 comercios integrados.
+Fase 4: Alianzas Estratégicas | Integración con nuevas entidades financieras. | 9 meses | Primer banco aliado integrado.
+Fase 5: Expansión Regional | Expansión a otros países de LATAM. | 12-18 meses | Entrada a un nuevo mercado.
+
+
+<hr>
+<p>Este documento cubre la implementación detallada del plan de negocio de <strong>Pagui</strong>. 🚀</p></body></html><!--EndFragment-->
+</body>
+</html>

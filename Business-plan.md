@@ -79,21 +79,43 @@ Pagui permite a los comercios ofrecer opciones de pago diferido sin fricciones, 
 - **Madurez:** Integración con más actores del ecosistema financiero.  
 
 ---
-<html><body>
-<!--StartFragment--><html><head></head><body><h1>Plan de Negocio - Pagui</h1>
-<h2>Implementación</h2>
-<h3>📅 Cronograma</h3>
-<p>Cronograma detallado de las fases clave del desarrollo y expansión de <strong>Pagui</strong>. Se han identificado hitos fundamentales, asignando plazos realistas con base en los recursos disponibles y las proyecciones de crecimiento.</p>
+# Implementación
 
-Fase | Actividad | Plazo Estimado | Hito Clave
--- | -- | -- | --
-Fase 1: Desarrollo | Ajustes y mejoras en la plataforma BNPL. | 3 meses | Plataforma lista para pruebas.
-Fase 2: Pruebas Piloto | Implementación con comercios seleccionados. | 4 meses | Primera adopción en comercios.
-Fase 3: Expansión Local | Captación de más comercios y usuarios. | 6 meses | 100 comercios integrados.
-Fase 4: Alianzas Estratégicas | Integración con nuevas entidades financieras. | 9 meses | Primer banco aliado integrado.
-Fase 5: Expansión Regional | Expansión a otros países de LATAM. | 12-18 meses | Entrada a un nuevo mercado.
+## Cronograma
+Se ha diseñado un cronograma detallado que abarca las fases clave del desarrollo y expansión de **Pagui**. Se han identificado hitos fundamentales, asignando plazos realistas con base en los recursos disponibles y las proyecciones de crecimiento.
 
+| **Fase** | **Actividad** | **Plazo Estimado** | **Hito Clave** |
+|----------|--------------|--------------------|---------------|
+| **Fase 1: Desarrollo** | Ajustes y mejoras en la plataforma BNPL. | 3 meses | Plataforma lista para pruebas. |
+| **Fase 2: Pruebas Piloto** | Implementación con comercios seleccionados. | 4 meses | Primera adopción en comercios. |
+| **Fase 3: Expansión Local** | Captación de más comercios y usuarios. | 6 meses | 100 comercios integrados. |
+| **Fase 4: Alianzas Estratégicas** | Integración con nuevas entidades financieras. | 9 meses | Primer banco aliado integrado. |
+| **Fase 5: Expansión Regional** | Expansión a otros países de LATAM. | 12-18 meses | Entrada a un nuevo mercado. |
 
-<hr>
-</body>
-</html>
+#  Riesgos y Contingencias
+
+## 🔍 Análisis de Riesgos
+Se han identificado posibles amenazas que podrían afectar el crecimiento de **Pagui**, evaluando su impacto y probabilidad.
+
+| **Riesgo** | **Probabilidad** | **Impacto** | **Estrategia de mitigación** |
+|-----------|----------------|------------|---------------------------|
+| **Fallas en la plataforma** | Media | Alta | Monitoreo 24/7 y equipo de soporte técnico. |
+| **Baja adopción por parte de los comercios** | Alta | Alta | Estrategia agresiva de marketing y pruebas piloto. |
+| **Riesgos regulatorios** | Media | Alta | Asesoría legal continua y adaptación a normativas. |
+| **Competencia agresiva** | Alta | Media | Diferenciación a través de seguridad y facilidad de integración. |
+| **Fraudes en BNPL** | Media | Alta | Algoritmos avanzados de detección de fraude y análisis de comportamiento del usuario. |
+| **Dependencia de terceros** | Media | Media | Diversificación de proveedores y acuerdos estratégicos. |
+| **Cambios en el comportamiento del consumidor** | Alta | Media | Investigación de mercado constante y adaptación de estrategias. |
+
+## Estrategias de Contingencia
+Se han definido planes de acción concretos para mitigar los riesgos identificados.
+
+| **Riesgo** | **Estrategia de Contingencia** |
+|-----------|--------------------------------|
+| **Fallas en la plataforma** | Implementación de redundancia en servidores y copias de seguridad automatizadas. |
+| **Baja adopción por comercios** | Incentivos y capacitaciones para comercios en la adopción del BNPL. |
+| **Riesgos regulatorios** | Trabajo continuo con expertos en normativas financieras. |
+| **Competencia agresiva** | Enfoque en diferenciación y experiencia del usuario. |
+| **Fraudes en BNPL** | Integración con bases de datos antifraude y sistemas de verificación en tiempo real. |
+| **Dependencia de terceros** | Creación de infraestructura propia y reducción de vulnerabilidad ante proveedores. |
+| **Cambios en el comportamiento del consumidor** | Flexibilidad en las estrategias de pago y adaptación a nuevas tendencias de compra. |

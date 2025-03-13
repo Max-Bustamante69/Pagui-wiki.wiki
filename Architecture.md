@@ -94,7 +94,8 @@ KYC_PROJECT/
 
 A detailed class diagram will be presented, illustrating the relationships between key software components, including user models, validations, integration services, and data flow.
 
-![image](https://github.com/user-attachments/assets/609c536c-1315-475f-9006-256676cf780e)
+![Imagen de WhatsApp 2025-03-13 a las 15 04 09_54886a25](https://github.com/user-attachments/assets/d3dc0aea-813c-4423-8cdf-25d567fb154e)
+
 
 
 ---

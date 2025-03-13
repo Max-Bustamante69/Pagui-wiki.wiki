@@ -51,16 +51,41 @@ MVC provides a modular, scalable, and secure architecture that effectively integ
 ### **Project Structure**
 
 ```bash
-backend/
+KYC_PROJECT/
+│── .pytest_cache/
+│── .vscode/
+│   ├── settings.json
+│── kyc/
+│   ├── _pycache_/
+│   ├── migrations/
+│   │   ├── _pycache_/
+│   │   ├── _init_.py
+│   │   ├── 0001_initial.py
+│   ├── templates/kyc/
+│   │   ├── test.html
+│   ├── utils/
+│   │   ├── _pycache_/
+│   │   ├── didit_client.py
+│   │   ├── _init_.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   ├── views.py
+│── KYC_Project/
+│   ├── _pycache_/
+│   ├── _init_.py
+│   ├── asgi.py
+│   ├── settings.py
+│   ├── urls.py
+│   ├── wsgi.py
+│── .env
+│── .gitignore
+│── curl.md
 │── manage.py
-│── config/  # Global project configuration
-│── apps/
-│   ├── users/  # User management
-│   ├── verification/  # Verification module
-│   ├── api/  # Main endpoints
-│   ├── core/  # Shared utilities and logic
-│── requirements.txt  # Project dependencies
-│── Dockerfile  # Container configuration
+│── README.md
+│── requirements.txt
 ```
 
 ---

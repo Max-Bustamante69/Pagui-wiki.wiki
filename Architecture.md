@@ -103,8 +103,8 @@ A detailed class diagram will be presented, illustrating the relationships betwe
 
 An entity-relationship diagram will be included to represent the database structure, relationships, and key constraints.
 
-![image](https://github.com/user-attachments/assets/0243f062-f99d-47ac-b78b-fd9df1273487)
 
+![Imagen de WhatsApp 2025-03-12 a las 21 21 42_c42f4399](https://github.com/user-attachments/assets/ad201bb7-2b9c-4000-bffe-0f2638740dfa)
 
 
 ---

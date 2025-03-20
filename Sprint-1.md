@@ -1,15 +1,5 @@
 # Plantilla de Wiki para Sprints de Proyecto
 
-## Plan de Negocios
-
-### Resumen Ejecutivo
-- **Descripción del Proyecto**: [Breve descripción del proyecto y su propósito]
-- **Objetivos del Sprint**: [Objetivos específicos que se buscan alcanzar en este sprint]
-
-### Análisis del Mercado
-- **Investigación de Mercado**: [Resumen de la investigación de mercado relevante]
-- **Clientes Objetivo**: [Descripción de los clientes a los que se dirige el proyecto]
-
 ## Actualización de Historias de Usuario (HU) y Prototipo
 
 ### Historias de Usuario

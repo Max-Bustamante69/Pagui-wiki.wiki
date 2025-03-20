@@ -1,19 +1,39 @@
 # Plantilla de Wiki para Sprints de Proyecto
 
-## Actualización de Historias de Usuario (HU) y Prototipo
+
+
+# Actualización de Historias de Usuario (HU)
 
 ### Historias de Usuario
-- **Historia de Usuario 1**: [Descripción de la historia de usuario]
-  - **Criterios de Aceptación**: [Criterios que deben cumplirse para considerar la historia como completa]
-- **Historia de Usuario 2**: [Descripción de la historia de usuario]
-  - **Criterios de Aceptación**: [Criterios que deben cumplirse para considerar la historia como completa]
+
+#### Historias Planeadas para este Sprint
+- **Historia de Usuario 1**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
+- **Historia de Usuario 2**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
 - [Agregar más historias de usuario según sea necesario]
 
-### Prototipo
-- **Enlace al Prototipo**: [Enlace a la herramienta de prototipado utilizada]
-- **Descripción del Prototipo**: [Breve descripción de las características y funcionalidades del prototipo]
+#### Historias Completadas
+- **Historia de Usuario 1**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
+  - **Criterios de Aceptación**: [Enlace a Criterios de Aceptación](URL_del_issue)
+  - **Justificación**: [Razones por las cuales se completó]
+- **Historia de Usuario 2**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
+  - **Criterios de Aceptación**: [Enlace a Criterios de Aceptación](URL_del_issue)
+  - **Justificación**: [Razones por las cuales se completó]
+- [Agregar más historias completadas según sea necesario]
 
-## Pruebas de Usabilidad
+#### Historias No Completadas
+- **Historia de Usuario 1**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
+  - **Criterios de Aceptación**: [Enlace a Criterios de Aceptación](URL_del_issue)
+  - **Justificación**: [Razones por las cuales no se completó]
+- **Historia de Usuario 2**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
+  - **Criterios de Aceptación**: [Enlace a Criterios de Aceptación](URL_del_issue)
+  - **Justificación**: [Razones por las cuales no se completó]
+- [Agregar más historias no completadas según sea necesario]
+
+#Actualizacion de Prototipo
+
+## Vistas actualizadas
+
+# Pruebas de Usabilidad
 
 ### Plan de Pruebas
 - **Objetivos de las Pruebas**: [Objetivos que se buscan alcanzar con las pruebas de usabilidad]
@@ -29,6 +49,9 @@
 - **Herramientas Utilizadas**: [Lista de herramientas utilizadas para el análisis estático]
 - **Resultados del Análisis**: [Resumen de los hallazgos del análisis estático]
 - **Acciones a Tomar**: [Acciones que se deben tomar en base a los resultados del análisis]
+
+## Backlog Actualizado
+![Backlog Actualizado](ruta/a/la/imagen/del/backlog.png)
 
 ## Conclusiones y Próximos Pasos
 - **Conclusiones del Sprint**: [Resumen de lo aprendido durante el sprint]

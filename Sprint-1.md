@@ -1,3 +1,23 @@
+
+
+This document serves as a comprehensive overview of the user stories, prototype updates, usability testing, and static analysis results for the current project sprint. It includes planned and completed user stories, testing evidence, and next steps for future sprints.
+
+## Table of Contents
+1. [Update of User Stories (US)](#update-of-user-stories-us)
+   - [User Stories](#user-stories)
+     - [Planned Stories for this Sprint](#planned-stories-for-this-sprint)
+     - [Completed Stories](#completed-stories)
+     - [Incomplete Stories](#incomplete-stories)
+2. [Prototype Update](#prototype-update)
+3. [Usability Testing](#usability-testing)
+   - [Test Plan](#test-plan)
+   - [Test Results](#test-results)
+4. [Static Analysis Results](#static-analysis-results)
+   - [Code Analysis](#code-analysis)
+5. [Updated Backlog](#updated-backlog)
+6. [Conclusions and Next Steps](#conclusions-and-next-steps)
+7. [Change Log](#change-log)
+
 # Update of User Stories (US)
 
 ## User Stories
@@ -12,13 +32,10 @@
 - [HU012](https://github.com/Grupo-Sveacol/be_user_validation/issues/1): Save the Collected Data
 - [HU013](https://github.com/Grupo-Sveacol/fe_user_validation/issues/11): Option to Return to Home Page
 
-
 ### Completed Stories
-In this sprint we managed to complete all of the User Stories we planned from the beginning, below you will see the a link to testing evidence for each and everyone of the User Stories that were completed for this sprint
-
+In this sprint, we managed to complete all of the User Stories we planned from the beginning. Below you will see the link to testing evidence for each and every one of the User Stories that were completed for this sprint.
 
 #### User Story Testing
-
 - **User Story 1**: [Description of the user story] - [Link to Issue](URL_of_issue)
   - **Acceptance Criteria**: [Link to Acceptance Criteria](URL_of_issue)
   - **Justification**: [Reasons why it was completed]
@@ -27,11 +44,8 @@ In this sprint we managed to complete all of the User Stories we planned from th
   - **Justification**: [Reasons why it was completed]
 ![image]
 
-
-
-
 ### Incomplete Stories
-As stated above there were no missing User Stories for this sprint, we are all up to date :)
+As stated above, there were no missing User Stories for this sprint; we are all up to date :)
 
 # Prototype Update
 

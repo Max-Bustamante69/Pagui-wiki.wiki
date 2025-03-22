@@ -58,8 +58,6 @@ A more complete set of the Usability tests done for this Sprint can be found in 
 
 ## Static Analysis Results
 
-### Code Analysis
-
 ### Code Quality Report
 Full ZIP report available in ['here'](https://github.com/Max-Bustamante69/Pagui-wiki/tree/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest)
 

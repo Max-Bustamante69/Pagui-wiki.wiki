@@ -69,7 +69,8 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 - **Actions to Take:** [Actions to be taken based on the analysis results]
 
 ## Updated Backlog
-![Updated Backlog]
+The following is the current state of the backlog, the following sprints will be covering the last 4 User Stories for the fully functional app result.
+The US that are inside the Backlog will be covered in sprint 3, and the ones in the Ready state will be covered in sprint 2.
 ![image](https://github.com/user-attachments/assets/584b854e-1639-4f46-ba16-3207e50ae7de)
 
 ## Conclusions and Next Steps

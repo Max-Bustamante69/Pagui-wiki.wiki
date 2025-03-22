@@ -7,7 +7,29 @@
 ### Historias de Usuario
 
 #### Historias Planeadas para este Sprint
-- **Historia de Usuario 1**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
+- **Historia de Usuario 1**:<html><body>
+<!--StartFragment--><h1 dir="auto">User Story: Interface for Starting the Process</h1>
+<p dir="auto"><strong>ID:</strong> HU001<br>
+<strong>Version:</strong> v1.0<br>
+<strong>Epic:</strong> KYC Verification<br>
+<strong>Feature:</strong> Invitation to Action<br>
+<strong>State:</strong> Pending<br>
+<strong>Actor:</strong> User<br>
+<strong>Priority:</strong> Must<br>
+<strong>Date:</strong> 09/02/2025</p>
+<h2 dir="auto">Description</h2>
+<p dir="auto">As a user, I want an interface to start the KYC verification process so that I can begin my identity validation smoothly.</p>
+<h2 dir="auto">Acceptance Criteria</h2>
+<markdown-accessiblity-table data-catalyst="">
+Condition/Action | Expected Result
+-- | --
+When the user accesses the onboarding page | The interface must clearly display the option to start the KYC verification process.
+When the user clicks on the "Start Verification" button | The system should proceed to the next step in the verification flow.
+
+</markdown-accessiblity-table><!--EndFragment-->
+</body>
+</html>
+ - [Enlace al Issue](https://github.com/Grupo-Sveacol/fe_user_validation/issues/18)
 - **Historia de Usuario 2**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
 - [Agregar más historias de usuario según sea necesario]
 

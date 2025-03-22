@@ -2,9 +2,9 @@
 
 # Update of User Stories (US)
 
-### User Stories
+## User Stories
 
-#### Planned Stories for this Sprint
+### Planned Stories for this Sprint
 - [HU001](https://github.com/Grupo-Sveacol/fe_user_validation/issues/18): User Story: Interface for Starting the Process
 - [HU002](https://github.com/Grupo-Sveacol/fe_user_validation/issues/12): User Story: Terms and Conditions Pop-up
 - [HU003](https://github.com/Grupo-Sveacol/be_user_validation/issues/5): Redirection to KYC Didit
@@ -15,8 +15,11 @@
 - [HU013](https://github.com/Grupo-Sveacol/fe_user_validation/issues/11): Option to Return to Home Page
 
 
-#### Completed Stories
+### Completed Stories
 In this sprint we managed to complete all of the User Stories we planned from the beginning, below you will see the a link to testing evidence for each and everyone of the User Stories that were completed for this sprint
+
+
+####User Story Testing
 
 - **User Story 1**: [Description of the user story] - [Link to Issue](URL_of_issue)
   - **Acceptance Criteria**: [Link to Acceptance Criteria](URL_of_issue)
@@ -26,7 +29,10 @@ In this sprint we managed to complete all of the User Stories we planned from th
   - **Justification**: [Reasons why it was completed]
 ![image]
 
-#### Incomplete Stories
+
+
+
+### Incomplete Stories
 As stated above there were no missing User Stories for this sprint, we are all up to date :)
 
 # Prototype Update

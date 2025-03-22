@@ -55,7 +55,7 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 # Usability Testing
 
 ## Code Quality Report
-Full ZIP report available in PY2 tsQuality.zip
+Full ZIP report available in ['here'](https://github.com/Max-Bustamante69/Pagui-wiki/tree/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest)
 
 ## Code Analysis
 

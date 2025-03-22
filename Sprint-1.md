@@ -18,7 +18,7 @@
 - **Historia de Usuario 2**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
   - **Criterios de Aceptación**: [Enlace a Criterios de Aceptación](URL_del_issue)
   - **Justificación**: [Razones por las cuales se completó]
-![image](https://github.com/user-attachments/assets/21cdca7f-dbab-42a0-864b-9283c7e393a8)
+![image]
 
 
 #### Historias No Completadas
@@ -52,7 +52,9 @@
 - **Acciones a Tomar**: [Acciones que se deben tomar en base a los resultados del análisis]
 
 ## Backlog Actualizado
-![Backlog Actualizado](ruta/a/la/imagen/del/backlog.png)
+![Backlog Actualizado]
+![image](https://github.com/user-attachments/assets/584b854e-1639-4f46-ba16-3207e50ae7de)
+
 
 ## Conclusiones y Próximos Pasos
 - **Conclusiones del Sprint**: [Resumen de lo aprendido durante el sprint]

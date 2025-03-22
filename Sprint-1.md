@@ -6,6 +6,7 @@ This document serves as a comprehensive overview of the user stories, prototype 
 1. [Update of User Stories (US)](#update-of-user-stories-us)
    - [User Stories](#user-stories)
      - [Planned Stories for this Sprint](#planned-stories-for-this-sprint)
+     - [ User Story Testing ](#user-story-testing)
      - [Completed Stories](#completed-stories)
      - [Incomplete Stories](#incomplete-stories)
 2. [Prototype Update](#prototype-update)

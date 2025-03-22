@@ -59,7 +59,9 @@
 ## Conclusiones y Próximos Pasos
 - **Conclusiones del Sprint**: [Resumen de lo aprendido durante el sprint]
 - **Próximos Pasos**: [Acciones a seguir en el próximo sprint]
+Durante este Sprint tuvimos la primera versión del prototipo funcional, logrando tener una conexión con la API de Didit, teniendo una conexión con un Webhook, el cual se conecta con Cloudflare Tunnel. En el desarrollo de este prototipo, aprendimos sobre el manejo del manejo de los túneles, que otorgan una conexión remota a la aplicación, además de que nos otorga el webhook al cual Didit se va a conectar. Por parte del frontend, vale la pena resaltar la implementación de cambios para que se conectara con la API.
 
+Para el próximo Sprint, nos encargaremos de conectar la API de tusdatos.co, además de implementar completamente el frontend con el backend.
 ---
 
 ## Historial de Cambios

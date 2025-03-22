@@ -5,14 +5,15 @@
 ### User Stories
 
 #### Planned Stories for this Sprint
-- [HU001: User Story: Interface for Starting the Process](https://github.com/Grupo-Sveacol/fe_user_validation/issues/18)
-- [HU002: User Story: Terms and Conditions Pop-up](https://github.com/Grupo-Sveacol/fe_user_validation/issues/12)
-- [HU003: Redirection to KYC Didit](https://github.com/Grupo-Sveacol/be_user_validation/issues/5)
-- [HU004: Feedback from Didit Result](https://github.com/Grupo-Sveacol/be_user_validation/issues/4)
-- [HU007: Decide Whether Data is Correct](https://github.com/Grupo-Sveacol/be_user_validation/issues/3)
-- [HU011: Support Contact Option for Rejected Users](https://github.com/Grupo-Sveacol/fe_user_validation/issues/13)
-- [HU012: Save the Collected Data](https://github.com/Grupo-Sveacol/be_user_validation/issues/1)
-- [HU013: Option to Return to Home Page](https://github.com/Grupo-Sveacol/fe_user_validation/issues/11)
+- [HU001](https://github.com/Grupo-Sveacol/fe_user_validation/issues/18): User Story: Interface for Starting the Process
+- [HU002](https://github.com/Grupo-Sveacol/fe_user_validation/issues/12): User Story: Terms and Conditions Pop-up
+- [HU003](https://github.com/Grupo-Sveacol/be_user_validation/issues/5): Redirection to KYC Didit
+- [HU004](https://github.com/Grupo-Sveacol/be_user_validation/issues/4): Feedback from Didit Result
+- [HU007](https://github.com/Grupo-Sveacol/be_user_validation/issues/3): Decide Whether Data is Correct
+- [HU011](https://github.com/Grupo-Sveacol/fe_user_validation/issues/13): Support Contact Option for Rejected Users
+- [HU012](https://github.com/Grupo-Sveacol/be_user_validation/issues/1): Save the Collected Data
+- [HU013](https://github.com/Grupo-Sveacol/fe_user_validation/issues/11): Option to Return to Home Page
+
 
 #### Completed Stories
 - **User Story 1**: [Description of the user story] - [Link to Issue](URL_of_issue)

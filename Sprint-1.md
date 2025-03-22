@@ -18,7 +18,6 @@
 - **Historia de Usuario 2**: [Descripción de la historia de usuario] - [Enlace al Issue](URL_del_issue)
   - **Criterios de Aceptación**: [Enlace a Criterios de Aceptación](URL_del_issue)
   - **Justificación**: [Razones por las cuales se completó]
-- [Agregar más historias completadas según sea necesario]
 ![image](https://github.com/user-attachments/assets/21cdca7f-dbab-42a0-864b-9283c7e393a8)
 
 

@@ -55,7 +55,7 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 # Usability Testing
 
 ## Code Quality Report
-Full ZIP report available [`here`](PY2 tsQuality.zip).
+Full ZIP report available in PY2 tsQuality.zip
 
 ## Code Analysis
 

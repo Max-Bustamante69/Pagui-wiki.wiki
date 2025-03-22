@@ -20,13 +20,7 @@
 <h2 dir="auto">Description</h2>
 <p dir="auto">As a user, I want an interface to start the KYC verification process so that I can begin my identity validation smoothly.</p>
 <h2 dir="auto">Acceptance Criteria</h2>
-<markdown-accessiblity-table data-catalyst="">
-Condition/Action | Expected Result
--- | --
-When the user accesses the onboarding page | The interface must clearly display the option to start the KYC verification process.
-When the user clicks on the "Start Verification" button | The system should proceed to the next step in the verification flow.
 
-</markdown-accessiblity-table><!--EndFragment-->
 </body>
 </html>
  - [Enlace al Issue](https://github.com/Grupo-Sveacol/fe_user_validation/issues/18)

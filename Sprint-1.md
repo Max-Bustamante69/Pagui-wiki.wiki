@@ -1,5 +1,3 @@
-# Wiki Template for Project Sprints
-
 # Update of User Stories (US)
 
 ## User Stories

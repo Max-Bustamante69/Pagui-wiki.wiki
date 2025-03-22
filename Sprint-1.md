@@ -62,6 +62,8 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 - **Results:** [Summary of the results obtained from usability testing]
 - **Recommendations:** [Recommendations based on the test results]
 
+A more complete set of the Usability tests done for this Sprint can be found in the [User Story Testing](#user-story-testing) section.
+
 ## Static Analysis Results
 
 ### Code Analysis

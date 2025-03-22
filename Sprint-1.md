@@ -54,32 +54,32 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 
 # Usability Testing
 
-## Code Quality Report
-Full ZIP report available in ['here'](https://github.com/Max-Bustamante69/Pagui-wiki/tree/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest)
-
-## Code Analysis
-
-### Tools Used  
-- SonarQube 
-
-### Analysis Results  
-[Resumen de los hallazgos, como problemas de seguridad, code smells, duplicaciones, etc.]
-
-### Actions to Take  
-[Listado de acciones recomendadas, como refactorización, correcciones de seguridad, optimización de código, etc.]
-
-## Analysis Details  
-[Aquí puedes incluir capturas de pantalla de los resultados de SonarQube para respaldar tus hallazgos.]
-
-
 A more complete set of the Usability tests done for this Sprint can be found in the [User Story Testing](#user-story-testing) section.
 
 ## Static Analysis Results
 
 ### Code Analysis
-- **Tools Used:** [List of tools used for static analysis]
-- **Analysis Results:** [Summary of findings from the static analysis]
-- **Actions to Take:** [Actions to be taken based on the analysis results]
+
+### Code Quality Report
+Full ZIP report available in ['here'](https://github.com/Max-Bustamante69/Pagui-wiki/tree/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest)
+
+### Code Analysis
+
+### Tools Used  
+- SonarQube 
+
+### Analysis Results  
+![](https://github.com/Max-Bustamante69/Pagui-wiki/blob/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest/Quty1.png)
+
+### Actions to Take  
+* It is recommended to thoroughly verify HTTP protocols and ensure they are properly configured. Additionally, development protocols should be correctly disabled before the official release.
+
+## Analysis Details  
+![](https://github.com/Max-Bustamante69/Pagui-wiki/blob/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest/Quty2.png)
+
+![](https://github.com/Max-Bustamante69/Pagui-wiki/blob/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest/Quty3.png)
+
+![](https://github.com/Max-Bustamante69/Pagui-wiki/blob/91db0d4d99d904a4384544b6778a852462bdba16/Qualitytest/Quty4.png)
 
 ## Updated Backlog
 The following is the current state of the backlog, the following sprints will be covering the last 4 User Stories for the fully functional app result.

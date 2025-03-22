@@ -54,13 +54,23 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 
 # Usability Testing
 
-### Test Plan
-- **Testing Objectives:** [Objectives to be achieved with usability testing]
-- **Testing Method:** [Description of the method used for testing]
+## Code Quality Report
+Full ZIP report available [`here`](PY2 tsQuality.zip).
 
-### Test Results
-- **Results:** [Summary of the results obtained from usability testing]
-- **Recommendations:** [Recommendations based on the test results]
+## Code Analysis
+
+### Tools Used  
+- SonarQube 
+
+### Analysis Results  
+[Resumen de los hallazgos, como problemas de seguridad, code smells, duplicaciones, etc.]
+
+### Actions to Take  
+[Listado de acciones recomendadas, como refactorización, correcciones de seguridad, optimización de código, etc.]
+
+## Analysis Details  
+[Aquí puedes incluir capturas de pantalla de los resultados de SonarQube para respaldar tus hallazgos.]
+
 
 A more complete set of the Usability tests done for this Sprint can be found in the [User Story Testing](#user-story-testing) section.
 

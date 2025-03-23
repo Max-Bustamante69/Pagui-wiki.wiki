@@ -66,3 +66,24 @@ El sistema de automatización de KYC se basa en dos componentes principales:
 - **Desarrollo:** Integración de APIs y pruebas piloto con **Pagui**.  
 - **Crecimiento:** Expansión de la solución para nuevos servicios de **Pagui**.  
 - **Madurez:** Consolidación de la solución como parte esencial del ecosistema de **Pagui**.  
+
+# **5. Cronograma del Proyecto**
+| Fase  | Actividad                                         | Plazo Estimado | Hito Clave                         |
+|-------|--------------------------------------------------|----------------|-----------------------------------|
+| Fase 1| Desarrollo e integración de APIs (Didit y TusDatos.com). | 2 meses        | Plataforma lista para pruebas.    |
+| Fase 2| Pruebas internas y ajuste del sistema.            | 1 mes          | Validación de funcionamiento.     |
+| Fase 3| Implementación en producción con Pagui.           | 2 meses        | Sistema operativo funcionando.    |
+| Fase 4| Mejora continua y soporte técnico.                | Permanente     | Expansión y soporte constante.    |
+
+### **Hitos Clave**
+- **Plataforma lista para pruebas:** Finalización del desarrollo y pruebas iniciales de APIs.  
+- **Validación de funcionamiento:** Comprobación de que las APIs se comuniquen correctamente con **Didit** y **TusDatos.com**.  
+- **Sistema operativo funcionando:** Integración finalizada con **Pagui** y disponibilidad para uso en producción.  
+- **Expansión y soporte constante:** Mejora continua basada en retroalimentación y nuevas necesidades.
+
+### **Recursos Necesarios**
+- Tecnología: Infraestructura de servidores seguros.
+- APIs Externas: Acceso a Didit y TusDatos.com.
+- Desarrolladores: Especialistas en Django, integración de APIs y manejo de bases de datos.
+- Seguridad: Sistemas avanzados de monitoreo para la prevención de fraudes.
+- Infraestructura de Comunicación: Protocolos seguros para la interacción con Pagui.

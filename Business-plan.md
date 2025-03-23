@@ -34,3 +34,35 @@ Este proyecto surge como respuesta a la necesidad de **Pagui** de implementar un
 - **Eficiencia:** Automatización completa que minimiza fricciones en la verificación de identidades.
 - **Innovación:** Uso de tecnologías avanzadas para la validación de identidades y detección de fraudes.
 - **Transparencia:** Comunicación clara y responsable con **Pagui** sobre los resultados de verificación.
+
+# **3 .Análisis del Mercado**
+## **Investigación de Mercado**
+El mercado de servicios de verificación de identidad está en constante crecimiento debido a la digitalización de los servicios financieros y la necesidad de cumplir con regulaciones cada vez más estrictas en temas de seguridad. La adopción de sistemas de KYC automatizados es una prioridad para las empresas que buscan garantizar la autenticidad de sus usuarios y prevenir fraudes.
+
+## **Segmentación del Mercado**
+- **B2B:** Empresas tecnológicas como **Pagui** que requieren procesos eficientes de verificación de identidad para sus usuarios.
+- **B2C:** Usuarios finales que desean acceder a servicios financieros de manera rápida y segura.
+
+## **Clientes Objetivo**
+- **Pagui:** Cliente principal y directo del proyecto.
+- **Clientes Corporativos de Pagui:** Empresas que se beneficiarán indirectamente al utilizar la solución de automatización de KYC.
+
+## **Análisis de Competencia**
+- Plataformas que ofrecen servicios de verificación de identidad como **Jumio**, **Onfido**, y **Auth0**.  
+- **Ventaja Competitiva:** Integración personalizada con **Pagui** y su capacidad para gestionar verificaciones a gran escala con rapidez y precisión.
+
+# **4. Producto o Servicio**
+## **Descripción del Producto/Servicio**
+El sistema de automatización de KYC se basa en dos componentes principales:
+1. **Validación de Identidad (Didit):** Uso de OCR y reconocimiento facial para autenticar la identidad del usuario.
+2. **Verificación de Antecedentes (TusDatos.com):** Consulta a bases de datos externas para verificar antecedentes legales y regulatorios.
+
+## **Propuesta de Valor**
+- Proceso totalmente automatizado que minimiza fricciones y errores humanos.  
+- Cumplimiento con regulaciones locales e internacionales en materia de KYC.  
+- Integración transparente con la infraestructura de **Pagui**.  
+
+## **Ciclo de Vida del Producto**
+- **Desarrollo:** Integración de APIs y pruebas piloto con **Pagui**.  
+- **Crecimiento:** Expansión de la solución para nuevos servicios de **Pagui**.  
+- **Madurez:** Consolidación de la solución como parte esencial del ecosistema de **Pagui**.  

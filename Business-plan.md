@@ -87,3 +87,16 @@ El sistema de automatización de KYC se basa en dos componentes principales:
 - Desarrolladores: Especialistas en Django, integración de APIs y manejo de bases de datos.
 - Seguridad: Sistemas avanzados de monitoreo para la prevención de fraudes.
 - Infraestructura de Comunicación: Protocolos seguros para la interacción con Pagui.
+
+# **6. Riesgos y Contingencias**
+## **Análisis de Riesgos**
+
+| **Riesgo**                               | **Probabilidad** | **Impacto** | **Estrategia de Mitigación**                                     |
+|---------------------------------------|------------------|-------------|----------------------------------------------------------------|
+| Fallas en la integración de APIs       | Media            | Alta        | Pruebas continuas y sistemas de redundancia.                  |
+| Problemas de seguridad o fraude        | Alta             | Alta        | Implementación de algoritmos avanzados y monitoreo constante.  |
+| Cambios regulatorios                    | Media            | Alta        | Monitoreo constante de regulaciones y actualización oportuna.  |
+| Dependencia de servicios externos       | Media            | Media       | Diseño modular que permita reemplazar componentes críticos.   |
+| Baja adopción por parte de Pagui       | Media            | Alta        | Pruebas piloto exitosas y comunicación constante con el cliente.|
+
+

@@ -37,7 +37,7 @@ This document serves as a comprehensive overview of the user stories, prototype 
 In this sprint, we managed to complete all of the User Stories we planned from the beginning. Below you will see the link to testing evidence for each and every one of the User Stories that were completed for this sprint.
 
 ### User Story Testing
-- ** Test case 1**: 
+- **Test case 1**: [User story HU001](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/User-story-test#user-story-hu001)
 - **Test case 2**: 
 ![image]
 

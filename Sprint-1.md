@@ -38,8 +38,13 @@ In this sprint, we managed to complete all of the User Stories we planned from t
 
 ### User Story Testing
 - **Test case 1**: [User story HU001](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/User-story-test#user-story-hu001)
-- **Test case 2**: 
-![image]
+- **Test case 2**: [User story HU002](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/User-story-test#user-story-hu002)
+- **Test case 3**: [User story HU003]()
+- **Test case 4**: [User story HU004]()
+- **Test case 7**: [User story HU007]()
+- **Test case 11**: [User story HU0011]()
+- **Test case 12**: [User story HU0012]()
+- **Test case 13**: [User story HU0013]()
 
 ### Incomplete Stories
 As stated above, there were no missing User Stories for this sprint; we are all up to date :)

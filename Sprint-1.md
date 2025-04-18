@@ -55,7 +55,13 @@ As stated above, there were no missing User Stories for this sprint; we are all 
 
 # Usability Testing
 
-A more complete set of the Usability tests done for this Sprint can be found in the [User Story Testing](#user-story-testing) section.
+We worked on another type of usability testing. Based on the test cases that were successfully completed for this sprint, we conducted a value test for each view of the project. These were the results provided by the LightHouse tool.
+
+## 1 environment.
+![image](https://github.com/user-attachments/assets/efa7a54c-9404-4fa2-ac11-93f8e91e0766)
+## 2 environment.
+![image](https://github.com/user-attachments/assets/22de64e6-f842-4961-a9d1-d1eda5c969d6)
+
 
 ## Static Analysis Results
 

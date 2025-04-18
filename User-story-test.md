@@ -1,3 +1,4 @@
+# Test cases.
 ## User story HU001.
 | Tester | User Story |
 |-------|------|
@@ -34,3 +35,32 @@
 | TC005 | Responsive desing of the pop-up. | Get the page URL. | 1 | Open the onboarding page on a mobile device. | The interface must clearly display the terms and conditions page. | N/A | | Linux and Windows.|
 | TC005 | Responsive desing of the pop-up. | Get the page URL. | 2 | The user clicks on "start verification" | The term and conditions page should be visible and functional on mobile devices. | N/A | | Linux and Windows.|
 | TC005 | Responsive desing of the pop-up. | Get the page URL. | 3 | Verify the visibility of the terms and conditions on a small screen. | The pop-up should be visible and functional on mobile devices. | N/A | | Linux and Windows.|
+
+## User story HU003.
+| Tester | User Story |
+|-------|------|
+| Ceyni Beltrán | HU003 |
+
+| TEST ID | TESTCASE NAME | PRECONDITION | STEP | ACTION | EXPECTED RESULT | STATUS | COMMENTS | ENVIRONMENT |
+|----|---|----|---|----|----|----|----|----|
+| TC001 | Verify redirection to Didit after accepting terms. | 1. Get the page URL. 2. The user is on terms and conditions pop-up. | 1 | The user accepts the terms and conditions. | The system should redirect the user to the Didit KYC verification page. | N/A | | Linux and Windows. |
+| TC002 | Handle redirection failure. | 1. Get the page URL. 2. The user is on terms and conditions pop-up. | 1 | The redirection to Didit fails. | The system should display an error message and offer the option to retry. | Passed | | Linux and Windows.|
+| TC003 | Validate timeout handling during redirection. | 1. Get the page URL. 2. The user is on terms and conditions pop-up.| 1 |The user accepts the terms and conditions. |The system should redirect the user to the Didit KYC verification page. | N/A | | Linux and Windows.|
+| TC003 | Validate timeout handling during redirection. | 1. Get the page URL. 2. The user is on terms and conditions pop-up. | 2 | Simulate a timeout scenary. | The system should display an appropriate timeout message. | N/A | | Linux and Windows.|
+
+## User sotry HU004.
+## User sotry HU007.
+## User sotry HU0011.
+## User sotry HU0012.
+## User sotry HU0013.
+
+# Manual test cases.
+## Manual user story HU001.
+## Manual user story HU002.
+## Manual user story HU003.
+## Manual user story HU004.
+## Manual user story HU007.
+## Manual user story HU0011.
+## Manual user story HU0012.
+## Manual user story HU0013.
+

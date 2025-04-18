@@ -37,12 +37,8 @@ This document serves as a comprehensive overview of the user stories, prototype 
 In this sprint, we managed to complete all of the User Stories we planned from the beginning. Below you will see the link to testing evidence for each and every one of the User Stories that were completed for this sprint.
 
 ### User Story Testing
-- **User Story 1**: [Description of the user story] - [Link to Issue](URL_of_issue)
-  - **Acceptance Criteria**: [Link to Acceptance Criteria](URL_of_issue)
-  - **Justification**: [Reasons why it was completed]
-- **User Story 2**: [Description of the user story] - [Link to Issue](URL_of_issue)
-  - **Acceptance Criteria**: [Link to Acceptance Criteria](URL_of_issue)
-  - **Justification**: [Reasons why it was completed]
+- ** Test case 1**: 
+- **Test case 2**: 
 ![image]
 
 ### Incomplete Stories

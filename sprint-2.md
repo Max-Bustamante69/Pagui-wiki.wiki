@@ -125,20 +125,4 @@ Funcionalidad | Tipo de Prueba | Justificación
 
 ---
 
-##  Sustentación
 
-### Para el Cliente
-
-- Sprint goal
-- Funcionalidades entregadas
-- Elementos pendientes o no alcanzados
-
-### Para el Profesor
-
-Área | Descripción
---|--
-Presentación Plan de Negocios | Resumen de la actualización (secciones 6 y 7)
-Presentación Pruebas de Usabilidad | Resumen del protocolo planeado
-Presentación Pruebas Automáticas | Resumen técnico y demo de pruebas automáticas
-
----

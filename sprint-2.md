@@ -1,6 +1,4 @@
-# 🧩 Proyecto Integrador 2 - Sprint 2
-
-## ✅ Entregables Sprint 2
+##  Entregables Sprint 2
 
 - [ ] Producto software con la funcionalidad comprometida.
 - [ ] Actualización de documentos anteriores (si aplica).
@@ -14,15 +12,35 @@
 
 ---
 
-## 📘 Segunda Versión del Plan de Negocio
+##  Segunda Versión del Plan de Negocio
 
 ### 6. Estrategia de Marketing y Ventas
 
 Describa una estrategia de marketing para dar a conocer el producto/servicio. 
 Incluya ideas para acercarse al público objetivo. Considere estos costos en la sección de finanzas.
 
-```markdown
+
 - Público objetivo:
 - Canales de promoción:
 - Estrategia de ventas:
 - Costos estimados asociados:
+</code></pre>
+<hr>
+<h3>7. Finanzas</h3>
+<h4>Presupuesto Pre-Operación</h4>
+
+RUBROS | FUENTE: Propio | FUENTE: Otras (especifique) | TOTAL
+-- | -- | -- | --
+Personal |   |   |  
+Equipos |   |   |  
+Software |   |   |  
+Materiales |   |   |  
+Salidas de campo |   |   |  
+Material bibliográfico |   |   |  
+Publicaciones / Patentes |   |   |  
+Servicios técnicos |   |   |  
+Viajes |   |   |  
+TOTAL |   |   |  
+
+
+

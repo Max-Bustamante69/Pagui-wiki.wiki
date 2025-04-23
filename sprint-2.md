@@ -2,6 +2,21 @@
 
 ### Software product with committed functionality.
 
+Here are the repositories containing the source code for the project:
+
+#### Backend Repository
+🔗 [GitHub - be_user_validation](https://github.com/Max-Bustamante69/be_user_validation)  
+> Contains the API and logic for user validation and authentication.
+
+#### Frontend Repository
+🔗 [GitHub - fe_user_validation](https://github.com/Max-Bustamante69/fe_user_validation)  
+> User interface for login, registration, and user feedback on validation.
+
+---
+
+Both repositories are forks of the original code and reflect the committed functionality for **Sprint 2**.
+
+
 ***
 
 

@@ -8,6 +8,9 @@ Sprint 2
 
 ### Evidencias de ceremonias.
 ![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)
+![image](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)
+![image](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
+
 
 - [ ] Casos de prueba diseñados y ejecutados.
 - [ ] Segunda versión del Plan de Negocios (secciones 6 y 7).

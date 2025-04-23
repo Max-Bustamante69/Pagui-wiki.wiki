@@ -1,134 +1,135 @@
-Sprint 2
-##  Entregables Sprint 2
 
-- [ ] Producto software con la funcionalidad comprometida.
-### Actualización de documentos anteriores.
-En la wiki, seccion de sprint 1 se evidencia la actualizacion de los puntos faltantes en la entrega anterior 
 
-- [ ] Backlog actualizado con historias en formato Gherkin.
 
-### Evidencias de ceremonias.
+# Sprint 2
+
+##Sprint 2 Deliverables
+
+- [ ] Software product with committed functionality.
+### Update of previous documents.
+In the wiki, under the Sprint 1 section, the missing points from the previous delivery are updated.
+
+- [ ] Backlog updated with stories in Gherkin format.
+
+### Ceremony Evidence
 ![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)
 ![image](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)
 ![image](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
 
-
-- [ ] Casos de prueba diseñados y ejecutados.
-- [ ] Segunda versión del Plan de Negocios (secciones 6 y 7).
-- [ ] Protocolo de Pruebas de Usabilidad (planeación).
-- [ ] Pruebas Automáticas documentadas y ejecutadas.
-
----
-
-##  Segunda Versión del Plan de Negocio
-
-### 6. Estrategia de Marketing y Ventas
-
-Describa una estrategia de marketing para dar a conocer el producto/servicio. 
-Incluya ideas para acercarse al público objetivo. Considere estos costos en la sección de finanzas.
-
-- Público objetivo:
-- Canales de promoción:
-- Estrategia de ventas:
-- Costos estimados asociados:
+- [ ] Test cases designed and executed.
+- [ ] Second version of the Business Plan (sections 6 and 7).
+- [ ] Usability Testing Protocol (planning only).
+- [ ] Automated Testing documented and executed.
 
 ---
 
-### 7. Finanzas
+##  Second Version of the Business Plan
 
-#### Presupuesto Pre-Operación
+### 6. Marketing and Sales Strategy
 
-RUBROS | FUENTE: Propio | FUENTE: Otras (especifique) | TOTAL
+Describe a marketing strategy to promote the product/service. 
+Include ideas for reaching the target audience. Consider these costs in the Finance section.
+
+- Target audience:
+- Promotion channels:
+- Sales strategy:
+- Estimated associated costs:
+
+---
+
+### 7. Finances
+
+#### Pre-Operation Budget
+
+CATEGORIES | SOURCE: Own | SOURCE: Others (specify) | TOTAL
 -- | -- | -- | --
-Personal |   |   |  
-Equipos |   |   |  
+Personnel |   |   |  
+Equipment |   |   |  
 Software |   |   |  
-Materiales |   |   |  
-Salidas de campo |   |   |  
-Material bibliográfico |   |   |  
-Publicaciones / Patentes |   |   |  
-Servicios técnicos |   |   |  
-Viajes |   |   |  
+Materials |   |   |  
+Field trips |   |   |  
+Bibliographic material |   |   |  
+Publications / Patents |   |   |  
+Technical services |   |   |  
+Travel |   |   |  
 **TOTAL** |   |   |  
 
 ---
 
-#### Presupuesto de la Operación
+#### Operation Budget
 
-##### Costos Fijos (mensuales)
+##### Fixed Costs (monthly)
 
-Rubro | Valor mensual
+Category | Monthly Value
 -- | --
  | 
  | 
 
-##### Costos Variables (por unidad o cliente)
+##### Variable Costs (per unit or client)
 
-Rubro | Valor por unidad o cliente
+Category | Value per unit or client
 -- | --
  | 
  | 
 
 ---
 
-#### Tipo de Producto o Servicio
+#### Type of Product or Service
 
-Describa el tipo de producto o servicio que se ofrecerá, junto con su valor por unidad o por cliente:
+Describe the type of product or service to be offered, along with its value per unit or per client:
 
-- Producto o Servicio:
-- Valor por unidad o cliente:
+- Product or Service:
+- Value per unit or client:
 
 ---
 
-#### Proyección en el Primer Año de Operación
+#### Projection for the First Year of Operation
 
-Mes | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
 --|--|--|--|--|--|--|--|--|--|--|--|--
-Clientes o ventas estimadas |   |   |   |   |   |   |   |   |   |   |   |  
-Ingresos ($) |   |   |   |   |   |   |   |   |   |   |   |  
-Egresos ($) |   |   |   |   |   |   |   |   |   |   |   |  
+Estimated clients or sales |   |   |   |   |   |   |   |   |   |   |   |  
+Income ($) |   |   |   |   |   |   |   |   |   |   |   |  
+Expenses ($) |   |   |   |   |   |   |   |   |   |   |   |  
 **Total ($)** |   |   |   |   |   |   |   |   |   |   |   |  
 
 ---
 
-#### Balance y Punto de Equilibrio
+#### Balance and Break-even Point
 
-- Gráfica de ingresos vs egresos a lo largo del año.
-- Indicar el mes estimado de punto de equilibrio (cuando ingresos = egresos).
-
----
-
-##  Protocolo de Pruebas de Usabilidad
-
-Planificación de pruebas con usuarios finales (solo planear, no ejecutar):
-
-- Objetivo de la prueba:
-- Perfil de los usuarios:
-- Tareas a realizar:
-- Métricas a evaluar:
-- Herramientas a utilizar:
-- Lugar y condiciones:
-- Fecha estimada de realización:
+- Chart of income vs expenses throughout the year.
+- Indicate the estimated month of break-even point (when income = expenses).
 
 ---
 
-##  Pruebas Automáticas de Software
+##  Usability Testing Protocol
 
-### Estrategia Documentada
+Planning usability tests with end users (planning only, not execution):
 
-Funcionalidad | Tipo de Prueba | Justificación
+- Objective of the test:
+- User profile:
+- Tasks to perform:
+- Metrics to evaluate:
+- Tools to be used:
+- Location and conditions:
+- Estimated test date:
+
+---
+
+## Automated Software Testing
+
+### Documented Strategy
+
+Functionality | Type of Test | Justification
 --|--|--
-[Ejemplo: Inicio de sesión] | Unitarias | Asegurar la validación de credenciales básicas
-[Ejemplo: Flujo de compra] | E2E | Validar la experiencia del usuario completa
+[Example: Login] | Unit | Ensure validation of basic credentials
+[Example: Purchase flow] | E2E | Validate the complete user experience
 ... | ... | ...
 
-**Recomendaciones:**
+**Recommendations:**
 
-- [ ] Ejecutar pruebas en cada pull request.
-- [ ] Rechazar código que no pase pruebas.
-- [ ] Mantener métricas de coverage del código.
-- [ ] Usar herramientas de análisis estático y corregir alertas.
+- [ ] Run tests on each pull request.
+- [ ] Reject code that does not pass tests.
+- [ ] Maintain code coverage metrics.
+- [ ] Use static analysis tools and fix detected issues.
 
 ---
-
-

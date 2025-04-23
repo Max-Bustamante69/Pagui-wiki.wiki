@@ -6,7 +6,7 @@ Sprint 2
 - [ ] Actualización de documentos anteriores (si aplica).
 - [ ] Backlog actualizado con historias en formato Gherkin.
 
-### Evidencias de ceremonias (grabaciones, fotos, actas).
+### Evidencias de ceremonias.
 ![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)
 
 - [ ] Casos de prueba diseñados y ejecutados.

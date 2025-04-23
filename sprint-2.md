@@ -12,7 +12,6 @@ Here are the repositories containing the source code for the project:
 🔗 [GitHub - fe_user_validation](https://github.com/Max-Bustamante69/fe_user_validation)  
 > User interface for login, registration, and user feedback on validation.
 
----
 
 Both repositories are forks of the original code and reflect the committed functionality for **Sprint 2**.
 

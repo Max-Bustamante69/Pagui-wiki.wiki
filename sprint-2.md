@@ -1,6 +1,6 @@
 ## Sprint 2 Deliverables
 
-### Software product with committed functionality.
+### **Software product with committed functionality.**
 
 Here are the repositories containing the source code for the project:
 
@@ -19,7 +19,7 @@ Both repositories are forks of the original code and reflect the committed funct
 ***
 
 
-### Update of previous documents.
+### **Update of previous documents.**
 In the wiki, under the Sprint 1 section, the missing points from the previous delivery are updated.
 
 ***

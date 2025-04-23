@@ -7,7 +7,7 @@
 ### Update of previous documents.
 In the wiki, under the Sprint 1 section, the missing points from the previous delivery are updated.
 
-### [ ] Backlog updated with stories in Gherkin format.
+### Backlog updated with stories in Gherkin format.
 link for the backlog:
 https://github.com/orgs/Grupo-Sveacol/projects/2/views/1?filterQuery=
 

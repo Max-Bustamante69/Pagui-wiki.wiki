@@ -36,6 +36,9 @@ panorenadev - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co)
 ![image](https://github.com/user-attachments/assets/6d37f088-01fb-46b9-9b05-8aeba339b122)
 ![image](https://github.com/user-attachments/assets/f794a8af-52c3-44fa-9bb8-6cf12f32997a)
 
+Ejemplo formato HU:
+![image](https://github.com/user-attachments/assets/0dfbf74a-358b-4459-8ffc-58b0cf4c95b1)
+
 ***
 
 

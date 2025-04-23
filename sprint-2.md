@@ -1,6 +1,6 @@
 ## Sprint 2 Deliverables
 
-- [ ] Software product with committed functionality.
+### Software product with committed functionality.
 
 ***
 
@@ -30,19 +30,19 @@ panorenadev - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co)
 ***
 
 
-- [ ] Test cases designed and executed.
+### Test cases designed and executed.
 
 ***
 
-- [ ] Second version of the Business Plan (sections 6 and 7).
+###  Second version of the Business Plan (sections 6 and 7).
 
 ***
 
-- [ ] Usability Testing Protocol (planning only).
+###  Usability Testing Protocol (planning only).
 
 ***
 
-- [ ] Automated Testing documented and executed.
+###  Automated Testing documented and executed.
 
 ---
 

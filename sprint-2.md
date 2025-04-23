@@ -4,6 +4,9 @@
 
 - [ ] Software product with committed functionality.
 
+***
+
+
 ### Update of previous documents.
 In the wiki, under the Sprint 1 section, the missing points from the previous delivery are updated.
 
@@ -18,14 +21,29 @@ the permissions were given to:
 Vianny6 - [gvmatura@unal.edu.co](mailto:gvmatura@unal.edu.co)
 panorenadev - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co) 
 
+***
+
+
 ### Ceremony Evidence
 ![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)
 ![image](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)
 ![image](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
 
+***
+
+
 - [ ] Test cases designed and executed.
+
+***
+
 - [ ] Second version of the Business Plan (sections 6 and 7).
+
+***
+
 - [ ] Usability Testing Protocol (planning only).
+
+***
+
 - [ ] Automated Testing documented and executed.
 
 ---

@@ -1,6 +1,6 @@
 # Sprint 2
 
-##Sprint 2 Deliverables
+## Sprint 2 Deliverables
 
 - [ ] Software product with committed functionality.
 

@@ -125,5 +125,5 @@
 _______
 
 # Manual test cases.
-URL excel manual test cases: https://docs.google.com/spreadsheets/d/1xHtQNRWVtfxMOEulYaZD0qvb0h1AvzMm/edit?usp=sharing&ouid=103216705214238488498&rtpof=true&sd=true
+URL excel: https://docs.google.com/spreadsheets/d/1xHtQNRWVtfxMOEulYaZD0qvb0h1AvzMm/edit?usp=sharing&ouid=103216705214238488498&rtpof=true&sd=true
 

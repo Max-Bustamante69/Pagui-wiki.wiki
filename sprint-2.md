@@ -1,70 +1,75 @@
-## Sprint 2 Deliverables
+# Sprint 2 Deliverables
 
-### **Software product with committed functionality.**
+## **. Software Product with Committed Functionality**
 
 Here are the repositories containing the source code for the project:
 
-#### Backend Repository
+### Backend Repository
 🔗 [GitHub - be_user_validation](https://github.com/Max-Bustamante69/be_user_validation)  
 > Contains the API and logic for user validation and authentication.
 
-#### Frontend Repository
+### Frontend Repository
 🔗 [GitHub - fe_user_validation](https://github.com/Max-Bustamante69/fe_user_validation)  
 > User interface for login, registration, and user feedback on validation.
 
-
-Both repositories are forks of the original code and reflect the committed functionality for **Sprint 2**.
-
-
-***
-
-
-### **Update of previous documents.**
-In the wiki, under the Sprint 1 section, the missing points from the previous delivery are updated.
-
-***
-
-
-### Backlog updated with stories in Gherkin format.
-link for the backlog:
-https://github.com/orgs/Grupo-Sveacol/projects/2/views/1?filterQuery=
-
-the permissions were given to: 
-Vianny6 - [gvmatura@unal.edu.co](mailto:gvmatura@unal.edu.co)
-panorenadev - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co) 
-
-![image](https://github.com/user-attachments/assets/6d37f088-01fb-46b9-9b05-8aeba339b122)
-![image](https://github.com/user-attachments/assets/f794a8af-52c3-44fa-9bb8-6cf12f32997a)
-
-Ejemplo formato HU:
-![image](https://github.com/user-attachments/assets/0dfbf74a-358b-4459-8ffc-58b0cf4c95b1)
-
-***
-
-
-### Ceremony Evidence
-![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)
-![image](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)
-![image](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
-
-***
-
-
-### Test cases designed and executed.
-
-***
-
-###  Second version of the Business Plan (sections 6 and 7).
-
-***
-
-###  Usability Testing Protocol (planning only).
-
-***
-
-###  Automated Testing documented and executed.
+> Both repositories are forks of the original code and reflect the committed functionality for **Sprint 2**.
 
 ---
+
+## **. Update of Previous Documents**
+
+The missing points from the previous delivery (Sprint 1) have been updated in the wiki under the Sprint 1 section.
+
+---
+
+## **. Backlog Updated with Stories in Gherkin Format**
+
+The backlog has been updated with user stories written in Gherkin format.  
+🔗 [Backlog Link](https://github.com/orgs/Grupo-Sveacol/projects/2/views/1?filterQuery=)
+
+### Permissions Granted:
+- **Vianny6** - [gvmatura@unal.edu.co](mailto:gvmatura@unal.edu.co)  
+- **panorenadev** - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co)
+
+### Example of User Story Format:
+![Example User Story Format](https://github.com/user-attachments/assets/0dfbf74a-358b-4459-8ffc-58b0cf4c95b1)
+
+---
+
+## **. Ceremony Evidence**
+
+Here is the evidence of the ceremonies conducted during Sprint 2:
+
+![Ceremony Evidence 1](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)  
+![Ceremony Evidence 2](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)  
+![Ceremony Evidence 3](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
+
+---
+
+## **. Test Cases Designed and Executed**
+
+Test cases for the committed functionality have been designed and executed. Documentation is available in the respective repositories.
+
+---
+
+## **. Second Version of the Business Plan**
+
+The second version of the Business Plan has been completed, including **sections 6 and 7**.
+
+---
+
+## **. Usability Testing Protocol**
+
+The **Usability Testing Protocol** has been planned and documented.
+
+---
+
+## **. Automated Testing**
+
+Automated tests have been documented and executed for the committed functionality.
+
+---
+
 
 ##  Second Version of the Business Plan
 

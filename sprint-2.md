@@ -1,15 +1,19 @@
-
-
-
 # Sprint 2
 
 ##Sprint 2 Deliverables
 
 - [ ] Software product with committed functionality.
+
 ### Update of previous documents.
 In the wiki, under the Sprint 1 section, the missing points from the previous delivery are updated.
 
-- [ ] Backlog updated with stories in Gherkin format.
+### [ ] Backlog updated with stories in Gherkin format.
+link for the backlog:
+https://github.com/orgs/Grupo-Sveacol/projects/2/views/1?filterQuery=
+
+the permissions were given to: 
+Vianny6 - [gvmatura@unal.edu.co](mailto:gvmatura@unal.edu.co)
+panorenadev - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co) 
 
 ### Ceremony Evidence
 ![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)

@@ -5,7 +5,10 @@ Sprint 2
 - [ ] Producto software con la funcionalidad comprometida.
 - [ ] Actualización de documentos anteriores (si aplica).
 - [ ] Backlog actualizado con historias en formato Gherkin.
-- [ ] Evidencias de ceremonias (grabaciones, fotos, actas).
+
+#[ ] Evidencias de ceremonias (grabaciones, fotos, actas).
+![image](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)
+
 - [ ] Casos de prueba diseñados y ejecutados.
 - [ ] Segunda versión del Plan de Negocios (secciones 6 y 7).
 - [ ] Protocolo de Pruebas de Usabilidad (planeación).

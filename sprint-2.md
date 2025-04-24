@@ -60,7 +60,7 @@ Test cases for the committed functionality have been designed and executed. [Use
 
 ## **. Second Version of the Business Plan**
 
-[Business plan](Business-plan.md)
+[Business plan](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/Business-plan)
 
 ---
 

@@ -25,13 +25,11 @@ The missing points from the previous delivery (Sprint 1) have been updated in th
 ## **. Backlog Updated with Stories in Gherkin Format**
 
 The backlog has been updated with user stories written in Gherkin format.  
-🔗 [Backlog Link](https://github.com/orgs/Grupo-Sveacol/projects/2/views/1?filterQuery=)
 
-### Permissions Granted:
-- **Vianny6** - [gvmatura@unal.edu.co](mailto:gvmatura@unal.edu.co)  
-- **panorenadev** - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co)
+### The permissions couldn't be granted by our interested party, so there's a page dedicated to the backlog.  
+[Go to Backlog](Backlog)
 
-[Ir al Backlog](Backlog)
+
 ### Example of User Story Format:
 ![Example User Story Format](https://github.com/user-attachments/assets/0dfbf74a-358b-4459-8ffc-58b0cf4c95b1)
 

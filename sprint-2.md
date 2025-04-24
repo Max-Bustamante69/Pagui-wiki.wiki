@@ -20,7 +20,7 @@ Here are the repositories containing the source code for the project:
 
 The missing points from the previous delivery (Sprint 1) have been updated in the wiki under the Sprint 1 section.
 
-[Go to Sprint 1](Sprint 1)
+[Go to Sprint 1](Sprint%201)
 
 ---
 

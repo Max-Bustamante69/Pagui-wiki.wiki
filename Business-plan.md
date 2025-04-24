@@ -1,216 +1,207 @@
+# 1. Executive Summary
+## **Project Description**
+This project involves the development of a KYC (Know Your Customer) automation system for **Pagui**, a technology company specialized in innovative financial solutions. The goal of the project is to provide a secure, efficient, and automated identity verification service that enables real-time identity validation and background checks through integration with two main services: **Didit** for identity validation and **TusDatos.com** for background verification.
 
-# 1.Resumen Ejecutivo
-## **Descripción del Proyecto**
-Este proyecto consiste en el desarrollo de un sistema de automatización de KYC (Know Your Customer) para **Pagui**, una empresa tecnológica especializada en soluciones financieras innovadoras. La finalidad del proyecto es ofrecer un servicio de verificación de identidad seguro, eficiente y automatizado que permita validar identidades en tiempo real y verificar antecedentes mediante la integración con dos servicios principales: **Didit** para la validación de identidad y **TusDatos.com** para la verificación de antecedentes.
+## **Business Description**
+The KYC automation project is developed with the purpose of providing **Pagui** with a modern and scalable solution for identity validation and background checks. This service aims to efficiently integrate with **Pagui**'s existing technological infrastructure, enabling a smooth and pleasant process for the user.
 
-## **Descripción del Negocio**
-El proyecto de automatización de KYC se desarrolla con el propósito de ofrecer a **Pagui** una solución moderna y escalable para la validación de identidades y verificación de antecedentes. Este servicio busca integrarse de manera eficiente con la infraestructura tecnológica existente de **Pagui**, permitiendo un proceso fluido y agradable para el usuario.
+## **Products/Services**
+- **KYC Automation:** System that verifies identities through OCR and facial recognition (**Didit**) and validates backgrounds through analysis of external databases (**TusDatos.com**).
+- **Continuous Integration:** APIs designed to easily integrate with **Pagui**'s existing platforms.
 
-## **Productos/Servicios**
-- **Automatización de KYC:** Sistema que verifica identidades mediante OCR y reconocimiento facial (**Didit**) y valida antecedentes mediante análisis de bases de datos externas (**TusDatos.com**).
-- **Integración Continua:** APIs diseñadas para integrarse fácilmente con las plataformas existentes de **Pagui**.
+## **Target Market**
+The main client of the project is **Pagui**, although its implementation also indirectly benefits **Pagui**'s corporate clients who require reliable identity validation processes. This system allows **Pagui** to offer more secure and efficient services to financial entities and allied businesses.
 
-## **Mercado Objetivo**
-El principal cliente del proyecto es **Pagui**, aunque su implementación también beneficia indirectamente a los clientes corporativos de **Pagui** que requieren procesos confiables de validación de identidades. Este sistema permite a **Pagui** ofrecer servicios más seguros y eficientes a entidades financieras y comercios aliados.
+## **Competition**
+Identity verification service providers such as **Jumio**, **Onfido**, and **Auth0**. The main advantage of this project is its customized integration with **Pagui**, enabling a continuous validation flow without the need for external tools.
 
-## **Competencia**
-Proveedores de servicios de verificación de identidad como **Jumio**, **Onfido**, y **Auth0**. La principal ventaja de este proyecto es su integración personalizada con **Pagui**, permitiendo un flujo continuo de validación sin necesidad de herramientas externas.
+## **Short and Long-Term Goals**
+- **Short term:** Complete API integration and conduct successful pilot tests with **Pagui**.
+- **Long term:** Expand functionality to include more verification sources and offer the service to other areas of **Pagui**'s business.
 
-## **Objetivos a Corto y Largo Plazo**
-- **Corto plazo:** Completar la integración de APIs y realizar pruebas piloto exitosas con **Pagui**.
-- **Largo plazo:** Ampliar la funcionalidad para incluir más fuentes de verificación y ofrecer el servicio a otras áreas del negocio de **Pagui**.
+# 2. Business Description
 
-# 2. Descripción del Negocio
+## **History and Background**
+This project arises in response to **Pagui**'s need to implement a secure and efficient automated system for identity verification.
 
-## **Historia y Antecedentes**
-Este proyecto surge como respuesta a la necesidad de **Pagui** de implementar un sistema automatizado seguro y eficiente para la verificación de identidades.
+## **Mission and Vision**
+- **Mission:** Provide **Pagui** with a robust and automated KYC system that allows identity and background validation with the highest possible accuracy.
+- **Vision:** Become the main provider of automated KYC systems for **Pagui**.
 
-## **Misión y Visión**
-- **Misión:** Proveer a **Pagui** un sistema robusto y automatizado de KYC que permita validar identidades y antecedentes con la mayor precisión posible.
-- **Visión:** Convertirse en el proveedor principal de sistemas KYC automatizados para **Pagui**.
+## **Values**
+- **Security:** Advanced data protection through encrypted processes and secure protocols.
+- **Efficiency:** Complete automation that minimizes friction in identity verification.
+- **Innovation:** Use of advanced technologies for identity validation and fraud detection.
+- **Transparency:** Clear and responsible communication with **Pagui** about verification results.
 
-## **Valores**
-- **Seguridad:** Protección avanzada de datos mediante procesos encriptados y protocolos seguros.
-- **Eficiencia:** Automatización completa que minimiza fricciones en la verificación de identidades.
-- **Innovación:** Uso de tecnologías avanzadas para la validación de identidades y detección de fraudes.
-- **Transparencia:** Comunicación clara y responsable con **Pagui** sobre los resultados de verificación.
+# **3. Market Analysis**
+## **Market Research**
+The identity verification services market is constantly growing due to the digitalization of financial services and the need to comply with increasingly strict security regulations. The adoption of automated KYC systems is a priority for companies seeking to ensure the authenticity of their users and prevent fraud.
 
-# **3 .Análisis del Mercado**
-## **Investigación de Mercado**
-El mercado de servicios de verificación de identidad está en constante crecimiento debido a la digitalización de los servicios financieros y la necesidad de cumplir con regulaciones cada vez más estrictas en temas de seguridad. La adopción de sistemas de KYC automatizados es una prioridad para las empresas que buscan garantizar la autenticidad de sus usuarios y prevenir fraudes.
+## **Market Segmentation**
+- **B2B:** Technology companies like **Pagui** that require efficient identity verification processes for their users.
+- **B2C:** End users who wish to access financial services quickly and securely.
 
-## **Segmentación del Mercado**
-- **B2B:** Empresas tecnológicas como **Pagui** que requieren procesos eficientes de verificación de identidad para sus usuarios.
-- **B2C:** Usuarios finales que desean acceder a servicios financieros de manera rápida y segura.
+## **Target Clients**
+- **Pagui:** Main and direct client of the project.
+- **Pagui's Corporate Clients:** Companies that will indirectly benefit from using the KYC automation solution.
 
-## **Clientes Objetivo**
-- **Pagui:** Cliente principal y directo del proyecto.
-- **Clientes Corporativos de Pagui:** Empresas que se beneficiarán indirectamente al utilizar la solución de automatización de KYC.
+## **Competitor Analysis**
+- Platforms that offer identity verification services such as **Jumio**, **Onfido**, and **Auth0**.  
+- **Competitive Advantage:** Customized integration with **Pagui** and its ability to handle large-scale verifications quickly and accurately.
 
-## **Análisis de Competencia**
-- Plataformas que ofrecen servicios de verificación de identidad como **Jumio**, **Onfido**, y **Auth0**.  
-- **Ventaja Competitiva:** Integración personalizada con **Pagui** y su capacidad para gestionar verificaciones a gran escala con rapidez y precisión.
+# **4. Product or Service**
+## **Product/Service Description**
+The KYC automation system is based on two main components:
+1. **Identity Validation (Didit):** Use of OCR and facial recognition to authenticate the user's identity.
+2. **Background Verification (TusDatos.com):** Querying external databases to verify legal and regulatory backgrounds.
 
-# **4. Producto o Servicio**
-## **Descripción del Producto/Servicio**
-El sistema de automatización de KYC se basa en dos componentes principales:
-1. **Validación de Identidad (Didit):** Uso de OCR y reconocimiento facial para autenticar la identidad del usuario.
-2. **Verificación de Antecedentes (TusDatos.com):** Consulta a bases de datos externas para verificar antecedentes legales y regulatorios.
+## **Value Proposition**
+- Fully automated process that minimizes friction and human errors.  
+- Compliance with local and international KYC regulations.  
+- Transparent integration with **Pagui**'s infrastructure.  
 
-## **Propuesta de Valor**
-- Proceso totalmente automatizado que minimiza fricciones y errores humanos.  
-- Cumplimiento con regulaciones locales e internacionales en materia de KYC.  
-- Integración transparente con la infraestructura de **Pagui**.  
-
-## **Ciclo de Vida del Producto**
-- **Desarrollo:** Integración de APIs y pruebas piloto con **Pagui**.  
-- **Crecimiento:** Expansión de la solución para nuevos servicios de **Pagui**.  
-- **Madurez:** Consolidación de la solución como parte esencial del ecosistema de **Pagui**.  
-
----
-# 5. Estrategia de Marketing y Ventas  
-
-## Plan de Marketing  
-
-### Público Objetivo  
-- **Usuarios técnicos**: Desarrolladores, equipos de TI o empresas que necesiten verificar datos entre servicios externos.  
-- **Casos de uso**: Validación de información en tiempo real, integración de APIs, automatización de procesos.  
-## Ventas y Distribución  
-
-### Modelo de Distribución  
-- **Opción 1 (Gratis + Donaciones)**:  
-  - Ofrecer la herramienta como código abierto y habilitar **GitHub Sponsors**.  
-  - Incluir un mensaje en el README: *"¿Te gusta el proyecto? ¡Considera apoyar con una estrella o donación!"*.  
-
-- **Opción 2 (Freemium)**:  
-  - Plan básico gratuito (límite de consultas API).  
-  - Plan premium (pago mensual) para mayor capacidad o soporte prioritario.  
-
-### Alianzas  
-- Colaborar con canales de YouTube técnicos para reviews (ej: "Midulive" o "HolaMundo").  
-- Integración con plataformas como Postman o RapidAPI (si aplica).  
+## **Product Life Cycle**
+- **Development:** API integration and pilot tests with **Pagui**.  
+- **Growth:** Expansion of the solution for new **Pagui** services.  
+- **Maturity:** Consolidation of the solution as an essential part of **Pagui**'s ecosystem.  
 
 ---
-## Estrategia de Precios  
-| Modelo          | Beneficios                          | Costo Estimado (Ejemplo) |  
-|-----------------|------------------------------------|--------------------------|  
-| **Open Source** | Acceso completo al código          | Gratis                   |  
-| **Freemium**    | 100 consultas/mes gratis           | $10/mes (plan premium)   |  
-| **Licencia**    | Uso comercial sin límites          | $99 (pago único)         |  
+# 5. Marketing and Sales Strategy  
+
+## Marketing Plan  
+
+### Target Audience  
+- **Technical users**: Developers, IT teams, or companies that need to verify data between external services.  
+- **Use cases**: Real-time information validation, API integration, process automation.  
+
+## Sales and Distribution  
+
+### Distribution Model  
+- **Option 1 (Free + Donations)**:  
+  - Offer the tool as open source and enable **GitHub Sponsors**.  
+  - Include a message in the README: *"Do you like the project? Consider supporting with a star or donation!"*.  
+
+- **Option 2 (Freemium)**:  
+  - Free basic plan (API call limit).  
+  - Premium plan (monthly fee) for higher capacity or priority support.  
+
+### Partnerships  
+- Collaborate with technical YouTube channels for reviews (e.g., "Midulive" or "HolaMundo").  
+- Integration with platforms like Postman or RapidAPI (if applicable).  
+
+---
+## Pricing Strategy  
+| Model            | Benefits                          | Estimated Cost (Example) |  
+|------------------|-----------------------------------|--------------------------|  
+| **Open Source**  | Full access to code               | Free                     |  
+| **Freemium**     | 100 queries/month free            | $10/month (premium plan) |  
+| **License**      | Unlimited commercial use          | $99 (one-time payment)   |  
 
 ---
 
-# 6. Finanzas
+# 6. Finances
 
-### Proyecciones Financieras:
+### Pre-operation Budget
 
-**Presupuesto pre-operación**
+| **ITEMS**                                  | **Own (entrepreneurial team)** | **Other sources (specify which)**         | **TOTAL**     |
+|--------------------------------------------|--------------------------------|-------------------------------------------|---------------|
+| PERSONNEL (team development hours)         | $15,000,000                    | $5,000,000 (scholarship or university aid)| $20,000,000   |
+| EQUIPMENT (PCs, monitors, etc.)            | $3,500,000                     | $7,000,000 (university infrastructure)    | $10,500,000   |
+| SOFTWARE (licenses, premium tools)         | $500,000                       | $1,000,000 (academic licenses)            | $1,500,000    |
+| MATERIALS (notebooks, printing)            | $200,000                       | $300,000                                  | $500,000      |
+| FIELD TRIPS                                | $0                             | $0                                        | $0            |
+| BIBLIOGRAPHIC MATERIAL                     | $300,000                       | $200,000                                  | $500,000      |
+| PUBLICATIONS, PATENTS OR SOFTWARE REG.     | $0                             | $500,000 (university aid)                 | $500,000      |
+| TECHNICAL SERVICES (audits, hosting, etc.) | $500,000                       | $1,000,000                                | $1,500,000    |
+| TRAVEL (events, presentations)             | $0                             | $1,000,000                                | $1,000,000    |
+| **TOTAL**                                  | **$20,000,000**                | **$16,000,000**                           | **$36,000,000** |
 
-| **RUBROS**                                     | **Propio (equipo emprendedor)** | **Otras fuentes (indique cuáles)**         | **TOTAL**     |
-|-----------------------------------------------|----------------------------------|--------------------------------------------|---------------|
-| PERSONAL (horas de desarrollo del equipo)      | $15,000,000                      | $5,000,000 (beca o apoyo universidad)      | $20,000,000   |
-| EQUIPOS (PCs, monitores, etc.)                 | $3,500,000                       | $7,000,000 (infraestructura universidad)   | $10,500,000   |
-| SOFTWARE (licencias, herramientas premium)     | $500,000                         | $1,000,000 (licencias académicas)          | $1,500,000    |
-| MATERIALES (cuadernos, impresiones)            | $200,000                         | $300,000                                   | $500,000      |
-| SALIDAS DE CAMPO                                | $0                               | $0                                         | $0            |
-| MATERIAL BIBLIOGRÁFICO                          | $300,000                         | $200,000                                   | $500,000      |
-| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE | $0                               | $500,000 (apoyo universidad)               | $500,000      |
-| SERVICIOS TÉCNICOS (auditorías, hosting, etc.) | $500,000                         | $1,000,000                                 | $1,500,000    |
-| VIAJES (eventos, presentaciones)               | $0                               | $1,000,000                                 | $1,000,000    |
-| **TOTAL**                                      | **$20,000,000**                  | **$16,000,000**                            | **$36,000,000** |
+## Operating Budget
 
-## Presupuesto de la operación
+### Fixed Operating Costs
 
-### Costos Fijos de la Operación
-
-| **Rubro**                           | **Valor mensual** |
+| **Item**                           | **Monthly Value** |
 |------------------------------------|-------------------|
-| Hosting/Servidor básico (Vercel) | $50,000           |
-| Dominio web                        | $15,000           |
-| Mantenimiento general (bugs, actualizaciones menores) | $80,000           |
-| **Total estimado mensual**         | **$165,000**      |
+| Hosting/Basic Server (Vercel)      | $50,000           |
+| Web Domain                         | $15,000           |
+| General Maintenance (bugs, minor updates) | $80,000     |
+| **Estimated Monthly Total**        | **$165,000**      |
 
 
 ---
 
-### Costos Variables de la Operación
+### Variable Operating Costs
 
-| **Rubro**                          | **Valor por unidad o cliente** |
-|-----------------------------------|--------------------------------|
-| Consumo de datos por usuario en servidor web | $200                          |
-| Envío de correos automáticos (notificaciones, verificación, etc.) | $100 por cliente               |
-| Costos por uso de APIs externas (servicios de verificación) | $300 por verificación          |
-| Soporte técnico o atención a usuarios (estimado por usuario activo) | $400 por cliente               |
-
-
----
-
-## Proyección en el primer año de operación
-
-| **Mes**                  | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  |
-|--------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| **Clientes estimados**   | 10  | 20  | 30  | 50  | 80  | 100 | 120 | 150 | 170 | 200 | 220 | 250 |
-| **Ingresos (COP)**       | 0   | 600k| 900k| 1.5M| 2.4M| 3M  | 3.6M| 4.5M| 5.1M| 6M  | 6.6M| 7.5M|
-| **Egresos (COP)**        | 300k| 400k| 600k| 900k| 1.2M| 1.5M| 1.8M| 2.2M| 2.5M| 2.8M| 3.2M| 3.6M|
-| **Total (COP)**          | -300k | 200k | 300k | 600k | 1.2M | 1.5M | 1.8M | 2.3M | 2.6M | 3.2M | 3.4M | 3.9M |
+| **Item**                          | **Value per unit or client** |
+|-----------------------------------|------------------------------|
+| Data usage per user on web server | $200                         |
+| Sending automatic emails (notifications, verification, etc.) | $100 per client |
+| Costs for external API usage (verification services) | $300 per verification |
+| Technical support or user service (estimated per active user) | $400 per client |
 
 
 ---
 
-# 7. Implementación
+## First Year Operation Projection
 
-### **Cronograma**
+| **Month**               | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  | 11  | 12  |
+|-------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| **Estimated Clients**   | 10  | 20  | 30  | 50  | 80  | 100 | 120 | 150 | 170 | 200 | 220 | 250 |
+| **Income (COP)**        | 0   | 600k| 900k| 1.5M| 2.4M| 3M  | 3.6M| 4.5M| 5.1M| 6M  | 6.6M| 7.5M|
+| **Expenses (COP)**      | 300k| 400k| 600k| 900k| 1.2M| 1.5M| 1.8M| 2.2M| 2.5M| 2.8M| 3.2M| 3.6M|
+| **Total (COP)**         | -300k | 200k | 300k | 600k | 1.2M | 1.5M | 1.8M | 2.3M | 2.6M | 3.2M | 3.4M | 3.9M |
 
-| Fase  | Actividad                                         | Plazo Estimado | Hito Clave                         |
-|-------|--------------------------------------------------|----------------|-----------------------------------|
-| Fase 1| Desarrollo e integración de APIs (Didit y TusDatos.com). | 2 meses        | Plataforma lista para pruebas.    |
-| Fase 2| Pruebas internas y ajuste del sistema.            | 1 mes          | Validación de funcionamiento.     |
-| Fase 3| Implementación en producción con Pagui.           | 2 meses        | Sistema operativo funcionando.    |
-| Fase 4| Mejora continua y soporte técnico.                | Permanente     | Expansión y soporte constante.    |
 
 ---
 
-### Principales Riesgos
-| Riesgo                          | Mitigación                          |  
-|---------------------------------|------------------------------------|  
-| Cambios en APIs de terceros     | Modularizar integraciones |  
-| Aumento costos operativos       | Precios variables según consumo real |  
-| Incumplimiento normativo KYC    | Auditorías trimestrales | 
+# 7. Implementation
 
-### Estrategia
-- **Arquitectura:** Microservicios con auto-scaling  
-- **Crecimiento:**  
-  - Año 1: 250 usuarios/mes  
-  - Año 2: 1,000 usuarios/mes (+3 APIs de verificación)  
+### **Schedule**
 
-### Requerimientos Futuros
-| Recurso          | Inicial (Año 1) | Escalado (Año 2) |  
-|------------------|----------------|------------------|  
-| Servidores       | 2 instancias   | Cluster (5+ nodos)|  
-| Ancho de Banda   | 100GB/mes      | 1TB/mes          |  
+| Phase  | Activity                                           | Estimated Time  | Key Milestone                      |
+|--------|----------------------------------------------------|-----------------|------------------------------------|
+| Phase 1| Development and API integration (Didit and TusDatos.com). | 2 months       | Platform ready for testing.        |
+| Phase 2| Internal testing and system adjustment.            | 1 month         | Functionality validation.          |
+| Phase 3| Production deployment with Pagui.                  | 2 months        | Operational system functioning.    |
+| Phase 4| Continuous improvement and technical support.      | Ongoing         | Constant expansion and support.    |
 
 ---
 
-### **Hitos Clave**
+### Main Risks
+| Risk                            | Mitigation                          |  
+|---------------------------------|-------------------------------------|  
+| Changes in third-party APIs     | Modularize integrations             |  
+| Increase in operational costs   | Variable pricing based on real use  |  
+| KYC regulatory non-compliance   | Quarterly audits                    | 
 
-- **Plataforma lista para pruebas:** Finalización del desarrollo y pruebas iniciales de APIs.  
-- **Validación de funcionamiento:** Comprobación de que las APIs se comuniquen correctamente con **Didit** y **TusDatos.com**.  
-- **Sistema operativo funcionando:** Integración finalizada con **Pagui** y disponibilidad para uso en producción.  
-- **Expansión y soporte constante:** Mejora continua basada en retroalimentación y nuevas necesidades.
+### Strategy
+- **Architecture:** Microservices with auto-scaling  
+- **Growth:**  
+  - Year 1: 250 users/month  
+  - Year 2: 1,000 users/month (+3 verification APIs)  
+
+### Future Requirements
+| Resource         | Initial (Year 1) | Scaling (Year 2) |  
+|------------------|------------------|------------------|  
+| Servers          | 2 instances      | Cluster (5+ nodes)|  
+| Bandwidth        | 100GB/month      | 1TB/month         |  
 
 ---
 
-### **Recursos Necesarios**
+### **Key Milestones**
 
-- Tecnología: Infraestructura de servidores seguros.
-- APIs Externas: Acceso a Didit y TusDatos.com.
-- Desarrolladores: Especialistas en Django, integración de APIs y manejo de bases de datos.
-- Seguridad: Sistemas avanzados de monitoreo para la prevención de fraudes.
-- Infraestructura de Comunicación: Protocolos seguros para la interacción con Pagui.
+- **Platform ready for testing:** Completion of development and initial API tests.  
+- **Functionality validation:** Verification that APIs communicate correctly with **Didit** and **TusDatos.com**.  
+- **Operational system functioning:** Final integration with **Pagui** and availability for production use.  
+- **Constant expansion and support:** Continuous improvement based on feedback and new needs.
 
+---
 
+### **Required Resources**
 
-
-
-
-
+- Technology: Secure server infrastructure.
+- External APIs: Access to Didit and TusDatos.com.
+- Developers: Specialists in Django, API integration, and database management.
+- Security: Advanced monitoring systems for fraud prevention.
+- Communication Infrastructure: Secure protocols for interaction with Pagui.

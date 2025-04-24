@@ -72,7 +72,7 @@ The **Usability Testing Protocol** has been planned and documented.
 
 ## **. Automated Testing**
 
-Automated tests have been documented and executed for the committed functionality. [Automated testing]()
+Automated tests have been documented and executed. [Automated testing](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/Automated-test-cases.)
 
 ---
 

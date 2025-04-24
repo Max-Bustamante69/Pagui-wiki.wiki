@@ -1,4 +1,4 @@
-# Automated frontend test cases.
+# Automated test cases.
 
 URL excel format: https://docs.google.com/spreadsheets/d/1P9uIPC8Y6xHCVV93mo50hAwBwshSQdSgkWCQ8dGrdJQ/edit?usp=sharing
 

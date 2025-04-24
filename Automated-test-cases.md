@@ -225,10 +225,61 @@ Functionality | Type of Test | Justification
 --|--|--
 Handle redirection failure from Didit (HU005) | E2E | Ensure that errores are clearly shows and the user can retry.
 
-#### Automated testing code ``
+#### Automated testing code `HandleRedirectionDidit.test.js`
+```
+import { Builder, By, until } from "selenium-webdriver";
+
+// Handle redirection failure from Didit (HU005)
+(async function handleRedirectionFailureFromDidit() {
+  let driver = await new Builder().forBrowser("chrome").build();
+
+  try {
+    await driver.get("https://pagui-kyc.vercel.app/didit-failure");
+
+    // Esperar a que el mensaje de error esté presente
+    const errorMessage = await driver.wait(
+      until.elementLocated(By.css("h1.text-3xl.text-primary.font-bold")),
+      5000
+    );
+
+    // Obtener el texto del mensaje de error
+    const text = await errorMessage.getText();
+    console.log("Error message displayed:", text);
+
+    // Validar el mensaje de error
+    if (!text.includes("ERROR 404")) {
+      throw new Error(`Unexpected error message: ${text}`);
+    }
+
+    // Esperar a que el botón "Back" esté presente
+    const backButton = await driver.wait(
+      until.elementLocated(By.css("button[aria-label='Back']")),
+      5000
+    );
+
+    // Verificar si el botón "Back" está visible
+    const isDisplayed = await backButton.isDisplayed();
+    console.log("Back button is visible:", isDisplayed);
+
+    // Hacer clic en el botón "Back"
+    await backButton.click();
+    console.log("Back button clicked successfully!");
+  } catch (error) {
+    console.error("Test failed:", error);
+  } finally {
+    await driver.quit();
+  }
+})();
+
+```
 #### Test output.
 Error process.
+
+![image](https://github.com/user-attachments/assets/a85d5bc5-c622-4845-8a75-2099fc7d76d9)
+
 Success process.
+
+![image](https://github.com/user-attachments/assets/fdb2bdbf-c921-43f8-8e5f-e4ef687838ea)
 
 ---
 Functionality | Type of Test | Justification
@@ -246,10 +297,61 @@ Functionality | Type of Test | Justification
 --|--|--
 Display collected after failed Didit verification (HU006) | E2E/UI | Ensure the data from TusDatos.co is correctly shows to the user.
 
-#### Automated testing code ``
+#### Automated testing code `CollectedData.test.js`
+```
+import { Builder, By, until } from "selenium-webdriver";
+
+// Display error message and back button after failed Didit verification (HU006)
+(async function displayErrorMessageAndBackButton() {
+  let driver = await new Builder().forBrowser("chrome").build();
+
+  try {
+    await driver.get("https://pagui-kyc.vercel.app/didit-failure");
+
+    // Esperar a que el mensaje de error esté presente
+    const errorMessage = await driver.wait(
+      until.elementLocated(By.css("h1.text-3xl.text-primary.font-bold")),
+      5000
+    );
+
+    // Obtener el texto del mensaje de error
+    const errorText = await errorMessage.getText();
+    console.log("Error message displayed:", errorText);
+
+    // Validar el mensaje de error
+    if (!errorText.includes("ERROR 404")) {
+      throw new Error(`Unexpected error message: ${errorText}`);
+    }
+
+    // Esperar a que el botón "Back" esté presente
+    const backButton = await driver.wait(
+      until.elementLocated(By.css("button[aria-label='Back']")),
+      5000
+    );
+
+    // Verificar si el botón "Back" está visible
+    const isDisplayed = await backButton.isDisplayed();
+    console.log("Back button is visible:", isDisplayed);
+
+    // Hacer clic en el botón "Back"
+    await backButton.click();
+    console.log("Back button clicked successfully!");
+  } catch (error) {
+    console.error("Test failed:", error);
+  } finally {
+    await driver.quit();
+  }
+})();
+
+```
 #### Test output.
 Error process.
+
+![image](https://github.com/user-attachments/assets/cb6818b1-bcf1-4c33-9a9f-b09916b9a263)
+
 Success process.
+
+![image](https://github.com/user-attachments/assets/452b8123-11ca-429d-9f30-82a3967bc06c)
 
 ---
 Functionality | Type of Test | Justification

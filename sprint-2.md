@@ -1,6 +1,8 @@
 # Sprint 2 Deliverables
 
 ## **. Software Product with Committed Functionality**
+[![Video Thumbnail](https://img.youtube.com/vi/m8lAzr3jS20/0.jpg)](https://www.youtube.com/watch?v=m8lAzr3jS20)
+
 
 Here are the repositories containing the source code for the project:
 

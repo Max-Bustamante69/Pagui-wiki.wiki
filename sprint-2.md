@@ -23,7 +23,7 @@ Here are the repositories containing the source code for the project:
 
 ## **. Update of Previous Documents**
 
-The missing points from the previous delivery (Sprint 1) have been updated in the wiki under the Sprint 1 section.
+The missing points from the previous delivery  have been updated in the wiki under the Sprint 1 section.
 
 [Go to Sprint 1](Sprint%201)
 

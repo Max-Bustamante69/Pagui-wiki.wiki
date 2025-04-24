@@ -60,7 +60,7 @@ Test cases for the committed functionality have been designed and executed. [Use
 
 ## **. Second Version of the Business Plan**
 
-The second version of the Business Plan has been completed, including **sections 6 and 7**.
+[Business plan](Business_plan.md)
 
 ---
 
@@ -74,8 +74,6 @@ The **Usability Testing Protocol** has been planned and documented.
 
 Automated tests have been documented and executed. [Automated testing](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/Automated-test-cases.)
 
----
-[Busisnes plan](Busisnes_plan.dm)
 ---
 
 ##  Usability Testing Protocol

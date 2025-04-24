@@ -369,10 +369,46 @@ Functionality | Type of Test | Justification
 --|--|--
 Show contact option after rejection (HU0011) | UI/E2E | Ensure users can contact support if verification fails.
 
-#### Automated testing code ``
+#### Automated testing code `ContactOptionVerification.test.js`
+```
+import { Builder, By, until } from "selenium-webdriver";
+
+// Show contact option after rejection (HU0011)
+(async function verifyContactOptionAfterRejection() {
+  let driver = await new Builder().forBrowser("chrome").build();
+
+  try {
+    await driver.get("https://pagui-kyc.vercel.app/rejected");
+
+    // Esperar a que el botón "Back" esté presente
+    const backButton = await driver.wait(
+      until.elementLocated(By.css("button[aria-label='Back']")),
+      5000
+    );
+
+    // Verificar si el botón "Back" está visible
+    const isDisplayed = await backButton.isDisplayed();
+    console.log("Back button is visible:", isDisplayed);
+
+    // Hacer clic en el botón "Back"
+    await backButton.click();
+    console.log("Back button clicked successfully!");
+  } catch (error) {
+    console.error("Test failed:", error);
+  } finally {
+    await driver.quit();
+  }
+})();
+
+```
 #### Test output.
 Error process.
+
+![image](https://github.com/user-attachments/assets/06279e4a-226d-414b-9249-d4fe6645a731)
+
 Success process.
+
+![image](https://github.com/user-attachments/assets/d24525e1-525b-472d-a44d-2cddfaa60589)
 
 ---
 ## HU0013
@@ -380,10 +416,49 @@ Functionality | Type of Test | Justification
 --|--|--
 Button to return to the main page after verification (HU0013) | UI/E2E | Check visibility and funcionality of the return button.
 
-#### Automated testing code ``
+#### Automated testing code `ReturnHome.test.js`
+```
+import { Builder, By, until } from "selenium-webdriver";
+
+// Button to return to the main page after verification (HU0013)
+(async function verifyReturnToHomeButton() {
+  let driver = await new Builder().forBrowser("chrome").build();
+
+  try {
+    await driver.get("https://pagui-kyc.vercel.app/verified");
+
+    // Esperar a que el botón "Back" esté presente
+    const backButton = await driver.wait(
+      until.elementLocated(By.css("button[aria-label='Back']")),
+      5000
+    );
+
+    // Verificar si el botón "Back" está visible
+    const isDisplayed = await backButton.isDisplayed();
+    console.log("Back button is visible:", isDisplayed);
+
+    // Hacer clic en el botón "Back"
+    await backButton.click();
+
+    // Verificar la redirección a la página principal
+    await driver.wait(until.urlIs("https://pagui-kyc.vercel.app/"), 5000);
+    console.log("Successfully returned to the home page!");
+  } catch (error) {
+    console.error("Test failed:", error);
+  } finally {
+    await driver.quit();
+  }
+})();
+
+```
 #### Test output.
 Error process.
+
+![image](https://github.com/user-attachments/assets/d4561eea-6404-4fe4-8b77-e032ed7e8b97)
+
 Success process.
+
+![image](https://github.com/user-attachments/assets/2ad8afae-4ef4-4019-929b-0ec9b00653ba)
 
 ---
 ### Documented Strategy

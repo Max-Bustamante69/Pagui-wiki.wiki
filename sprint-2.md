@@ -31,6 +31,7 @@ The backlog has been updated with user stories written in Gherkin format.
 - **Vianny6** - [gvmatura@unal.edu.co](mailto:gvmatura@unal.edu.co)  
 - **panorenadev** - [panoreaac@eafit.edu.co](mailto:panoreaac@eafit.edu.co)
 
+[Ir al Backlog](Backlog)
 ### Example of User Story Format:
 ![Example User Story Format](https://github.com/user-attachments/assets/0dfbf74a-358b-4459-8ffc-58b0cf4c95b1)
 

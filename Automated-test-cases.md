@@ -1,14 +1,5 @@
 # Automated frontend test cases.
 
-Functionality | Type of Test | Justification
---|--|--
-Handle redirection failure from Didit (HU005) | E2E | Ensure that errores are clearly shows and the user can retry.
-Stop process after failed Didit verification (HU005) | E2E/UI | Inform user of failure and provide options to retry or contact support.
-Display collected after failed Didit verification (HU006) | E2E/UI | Ensure the data from TusDatos.co is correctly shows to the user.
-Allow user to give feedback on collected data (HU006) | Integration/E2E | Confirm feedback is captured and processed correctly by the user.
-Show contact option after rejection (HU0011) | UI/E2E | Ensure users can contact support if verification fails.
-utton to return to the main page after verification (HU0013) | UI/E2E | Check visibility and funcionality of the return button.
-
 ### HU001.
 Functionality | Type of Test | Justification
 --|--|--
@@ -54,7 +45,14 @@ import { Builder, By, until } from "selenium-webdriver";
 
 ```
 #### Test output.
+Error process.
+
+![image](https://github.com/user-attachments/assets/3db67847-b888-4056-a8a7-e1b70bbc91f3)
+
+Success process.
+
 ![image](https://github.com/user-attachments/assets/ddbf5aa9-a1b0-4ccf-b48f-a67bc4cdfdf0)
+
 ----
 Functionality | Type of Test | Justification
 --|--|--
@@ -94,6 +92,12 @@ import { Builder, By, until } from "selenium-webdriver";
 
 ```
 #### Test output.
+Error process.
+
+![image](https://github.com/user-attachments/assets/ae95c362-4445-4d3a-9a15-e156fa7449ee)
+
+Success process.
+
 ![image](https://github.com/user-attachments/assets/d8959cd4-daff-424e-977c-3e7d9f27291f)
 ---
 Functionality | Type of Test | Justification
@@ -138,6 +142,12 @@ import chrome from "selenium-webdriver/chrome.js";
 })();
 ```
 #### Test output.
+Error process.
+
+![image](https://github.com/user-attachments/assets/bb7c0238-7f72-40c2-80d1-949c45f4b5b9)
+
+Success process.
+
 ![image](https://github.com/user-attachments/assets/ac28cfeb-fc15-4a94-801d-11d6de5eaa48)
 
 ---
@@ -146,8 +156,60 @@ Functionality | Type of Test | Justification
 --|--|--
 Accept terms and conditions (HU002) | E2E | Validate the full flow from display to acceptance.
 
-#### Automated testing code ``
+#### Automated testing code `AcceptTermsCondi.test.js`
+```
+import { Builder, By, until } from "selenium-webdriver";
+
+// Accept terms and conditions (HU002)
+(async function verifyAcceptTerms() {
+  let driver = await new Builder().forBrowser("chrome").build();
+
+  try {
+    await driver.get("https://pagui-kyc.vercel.app/terms");
+
+    // Simular desplazamiento al final de los términos
+    const termsContent = await driver.findElement(By.css("a[aria-label='Read all terms first']"));
+    await driver.executeScript("arguments[0].scrollIntoView(true);", termsContent);
+
+    // Esperar un momento para que el botón se habilite
+    await driver.sleep(1000);
+
+    // Esperar a que el botón "Aceptar" esté presente
+    const acceptButton = await driver.wait(
+      until.elementLocated(By.css("button[aria-label='Accept']")),
+      10000 // Aumentar tiempo de espera
+    );
+
+    // Verificar si el botón está habilitado
+    const isEnabled = await acceptButton.isEnabled();
+    console.log("Accept button is enabled:", isEnabled);
+
+    if (!isEnabled) {
+      throw new Error("Accept button is disabled. Ensure all terms are read before enabling.");
+    }
+
+    // Hacer clic en el botón "Aceptar"
+    await acceptButton.click();
+
+    // Verificar la redirección
+    await driver.wait(until.urlContains("/next-step"), 5000);
+    console.log("Redirection to the next step successful!");
+  } catch (error) {
+    console.error("Test failed:", error);
+  } finally {
+    await driver.quit();
+  }
+})();
+```
 #### Test output.
+Error process.
+
+![image](https://github.com/user-attachments/assets/8843d182-2e4b-4aa1-9db6-308b3f418a3f)
+
+Succes proces.
+
+![image](https://github.com/user-attachments/assets/b6c3f303-e163-4e0d-9c6a-2331da331c87)
+
 ---
 Functionality | Type of Test | Justification
 --|--|--
@@ -155,8 +217,72 @@ Disable "Accept" button until terms are read (HU002) | UI | Check UI logic (scro
 
 #### Automated testing code ``
 #### Test output.
+Error process.
+Success process.
 ---
 ## HU005
+Functionality | Type of Test | Justification
+--|--|--
+Handle redirection failure from Didit (HU005) | E2E | Ensure that errores are clearly shows and the user can retry.
+
+#### Automated testing code ``
+#### Test output.
+Error process.
+Success process.
+
+---
+Functionality | Type of Test | Justification
+--|--|--
+Stop process after failed Didit verification (HU005) | E2E/UI | Inform user of failure and provide options to retry or contact support.
+
+#### Automated testing code ``
+#### Test output.
+Error process.
+Success process.
+
+---
+## HU006
+Functionality | Type of Test | Justification
+--|--|--
+Display collected after failed Didit verification (HU006) | E2E/UI | Ensure the data from TusDatos.co is correctly shows to the user.
+
+#### Automated testing code ``
+#### Test output.
+Error process.
+Success process.
+
+---
+Functionality | Type of Test | Justification
+--|--|--
+Allow user to give feedback on collected data (HU006) | Integration/E2E | Confirm feedback is captured and processed correctly by the user.
+
+#### Automated testing code ``
+#### Test output.
+Error process.
+Success process.
+
+---
+## HU0011
+Functionality | Type of Test | Justification
+--|--|--
+Show contact option after rejection (HU0011) | UI/E2E | Ensure users can contact support if verification fails.
+
+#### Automated testing code ``
+#### Test output.
+Error process.
+Success process.
+
+---
+## HU0013
+Functionality | Type of Test | Justification
+--|--|--
+Button to return to the main page after verification (HU0013) | UI/E2E | Check visibility and funcionality of the return button.
+
+#### Automated testing code ``
+#### Test output.
+Error process.
+Success process.
+
 ---
 ### Documented Strategy
 Functionality | Type of Test | Justification

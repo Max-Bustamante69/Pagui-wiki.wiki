@@ -84,8 +84,8 @@ Planning usability tests with end users (planning only, not execution):
 | **System** | Integrated third-party APIs | API response accuracy |
 
 - Tasks to perform:
-   - Upload national ID + selfie → Validate Didit response (success/failure)
-   - Test edge cases: blurred documents, low-light selfies
+   - Upload national ID → Validate Didit response (success/failure)
+   - Test edge cases: blurred documents
    - Submit test ID numbers → Verify TusDatos.com data matching
    - End-to-end test from frontend submission to backend processing
 - Metrics to evaluate: Performance with more than 100k users

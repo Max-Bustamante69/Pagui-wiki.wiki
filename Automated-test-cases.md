@@ -1,5 +1,10 @@
 # Automated frontend test cases.
 
+URL excel format: https://docs.google.com/spreadsheets/d/1P9uIPC8Y6xHCVV93mo50hAwBwshSQdSgkWCQ8dGrdJQ/edit?usp=sharing
+
+Esta URL muestra toda la documentación y ejecución de los casos de prueba Automatizadas, pero brevemente mostraremos las primeras pruebas que se realizaron. 
+
+---
 ### HU001.
 Functionality | Type of Test | Justification
 --|--|--
@@ -211,15 +216,6 @@ Succes proces.
 ![image](https://github.com/user-attachments/assets/b6c3f303-e163-4e0d-9c6a-2331da331c87)
 
 ---
-Functionality | Type of Test | Justification
---|--|--
-Disable "Accept" button until terms are read (HU002) | UI | Check UI logic (scroll requirement and button state).
-
-#### Automated testing code ``
-#### Test output.
-Error process.
-Success process.
----
 ## HU005
 Functionality | Type of Test | Justification
 --|--|--
@@ -282,16 +278,6 @@ Success process.
 ![image](https://github.com/user-attachments/assets/fdb2bdbf-c921-43f8-8e5f-e4ef687838ea)
 
 ---
-Functionality | Type of Test | Justification
---|--|--
-Stop process after failed Didit verification (HU005) | E2E/UI | Inform user of failure and provide options to retry or contact support.
-
-#### Automated testing code ``
-#### Test output.
-Error process.
-Success process.
-
----
 ## HU006
 Functionality | Type of Test | Justification
 --|--|--
@@ -352,16 +338,6 @@ Error process.
 Success process.
 
 ![image](https://github.com/user-attachments/assets/452b8123-11ca-429d-9f30-82a3967bc06c)
-
----
-Functionality | Type of Test | Justification
---|--|--
-Allow user to give feedback on collected data (HU006) | Integration/E2E | Confirm feedback is captured and processed correctly by the user.
-
-#### Automated testing code ``
-#### Test output.
-Error process.
-Success process.
 
 ---
 ## HU0011
@@ -459,13 +435,3 @@ Error process.
 Success process.
 
 ![image](https://github.com/user-attachments/assets/2ad8afae-4ef4-4019-929b-0ec9b00653ba)
-
----
-### Documented Strategy
-Functionality | Type of Test | Justification
---|--|--
-Redirect to Didit after accepting terms (HU003) | Integration/ E2E | Validate the connection between frontend and Didit.
-Handle error or timeout during redirection (HU003) | E2E | Ensure a clear error message is shows if the redirection fails.
-Receive response from Didit `approved/rejected` (HU004) | Integration | Validate that the system correctly interprets external responses.
-Show collected data to the user (HU007) | E2E/UI | Verify that users can view and confir or report errores in their data.
-Store encrypted data after verification (HU0012) | unit/Backend | Test encryption logic and secure storage.

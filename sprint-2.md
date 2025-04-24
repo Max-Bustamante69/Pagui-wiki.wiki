@@ -93,6 +93,7 @@ Planning usability tests with end users (planning only, not execution):
 - Location and conditions: living room and classroom
 - Estimated test date: 05-09/05/25
 
+URl user investigation Protocol: https://eafit.sharepoint.com/:w:/s/PAGUI-PROYECTOINT.II2025-1/EdOBJq3EmH1App8h86i47L4Bk9tsq1c6TqyX1Hm_eTliHA?e=L3AB2c
 ---
 
 ## Automated Software Testing

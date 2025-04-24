@@ -82,6 +82,7 @@ Planning usability tests with end users (planning only, not execution):
 
 - Objective of the test: Validate end-to-end functionality, performance, and security of the KYC automation system integrating
 - User profile:
+
 | Role | Description | Test Focus |
 |------|-------------|------------|
 | **End User** | Pagui customers submitting documents | UI/UX, document upload success rate |

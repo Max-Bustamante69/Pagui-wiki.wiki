@@ -1,6 +1,8 @@
 # Sprint 2 Deliverables
 
 ## **. Software Product with Committed Functionality**
+
+Here’s a YouTube video quickly showcasing the functionality. Be sure to come back
 [![Video Thumbnail](https://img.youtube.com/vi/m8lAzr3jS20/0.jpg)](https://www.youtube.com/watch?v=m8lAzr3jS20)
 
 

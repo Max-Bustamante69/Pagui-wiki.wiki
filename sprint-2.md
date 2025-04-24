@@ -121,11 +121,4 @@ Show contact option after rejection (HU0011) | UI/E2E | Ensure users can contact
 Store encrypted data after verification (HU0012) | unit/Backend | Test encryption logic and secure storage.
 Button to return to the main page after verification (HU0013) | UI/E2E | Check visibility and funcionality of the return button.
 
-**Recommendations:**
-
-- [ ] Run tests on each pull request.
-- [ ] Reject code that does not pass tests.
-- [ ] Maintain code coverage metrics.
-- [ ] Use static analysis tools and fix detected issues.
-
 ---

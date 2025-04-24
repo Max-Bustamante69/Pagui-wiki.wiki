@@ -183,6 +183,10 @@ Disable "Accept" button until terms are read (HU002) | UI | Check UI logic (scro
 Redirect to Didit after accepting terms (HU003) | Integration/ E2E | Validate the connection between frontend and Didit.
 Handle error or timeout during redirection (HU003) | E2E | Ensure a clear error message is shows if the redirection fails.
 Receive response from Didit `approved/rejected` (HU004) | Integration | Validate that the system correctly interprets external responses.
+Handle redirection failure from Didit (HU005) | E2E | Ensure that errores are clearly shows and the user can retry.
+Stop process after failed Didit verification (HU005) | E2E/UI | Inform user of failure and provide options to retry or contact support.
+Display collected after failed Didit verification (HU006) | E2E/UI | Ensure the data from TusDatos.co is correctly shows to the user.
+Allow user to give feedback on collected data (HU006) | Integration/E2E | Confirm feedback is captured and processed correctly by the user.
 Show collected data to the user (HU007) | E2E/UI | Verify that users can view and confir or report errores in their data.
 Show contact option after rejection (HU0011) | UI/E2E | Ensure users can contact support if verification fails.
 Store encrypted data after verification (HU0012) | unit/Backend | Test encryption logic and secure storage.

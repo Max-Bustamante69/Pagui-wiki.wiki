@@ -173,9 +173,9 @@ El sistema de automatización de KYC se basa en dos componentes principales:
 ### Principales Riesgos
 | Riesgo                          | Mitigación                          |  
 |---------------------------------|------------------------------------|  
-| Cambios en APIs de terceros     | Modularizar integraciones + contratos SLAs |  
+| Cambios en APIs de terceros     | Modularizar integraciones |  
 | Aumento costos operativos       | Precios variables según consumo real |  
-| Incumplimiento normativo KYC    | Auditorías trimestrales + asesoría legal | 
+| Incumplimiento normativo KYC    | Auditorías trimestrales | 
 
 ### Estrategia
 - **Arquitectura:** Microservicios con auto-scaling  

@@ -19,7 +19,8 @@ Here are the repositories containing the source code for the project:
 ## **. Update of Previous Documents**
 
 The missing points from the previous delivery (Sprint 1) have been updated in the wiki under the Sprint 1 section.
-[Go to sprint 1](sprint 1)
+
+[Go to Backlog](sprint 1)
 ---
 
 ## **. Backlog Updated with Stories in Gherkin Format**

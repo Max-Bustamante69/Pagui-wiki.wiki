@@ -64,12 +64,6 @@ Test cases for the committed functionality have been designed and executed. [Use
 
 ---
 
-## **. Usability Testing Protocol**
-
-The **Usability Testing Protocol** has been planned and documented.
-
----
-
 ## **. Automated Testing**
 
 Automated tests have been documented and executed. [Automated testing](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/Automated-test-cases.)

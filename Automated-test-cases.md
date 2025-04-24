@@ -1,5 +1,3 @@
-# Automated test cases.
-
 URL excel format: https://docs.google.com/spreadsheets/d/1P9uIPC8Y6xHCVV93mo50hAwBwshSQdSgkWCQ8dGrdJQ/edit?usp=sharing
 
 Esta URL muestra toda la documentación y ejecución de los casos de prueba Automatizadas, pero brevemente mostraremos las primeras pruebas que se realizaron. 

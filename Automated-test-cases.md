@@ -2,8 +2,6 @@
 
 Functionality | Type of Test | Justification
 --|--|--
-Accept terms and conditions (HU002) | E2E | Validate the full flow from display to acceptance.
-Disable "Accept" button until terms are read (HU002) | UI | Check UI logic (scroll requirement and button state).
 Handle redirection failure from Didit (HU005) | E2E | Ensure that errores are clearly shows and the user can retry.
 Stop process after failed Didit verification (HU005) | E2E/UI | Inform user of failure and provide options to retry or contact support.
 Display collected after failed Didit verification (HU006) | E2E/UI | Ensure the data from TusDatos.co is correctly shows to the user.
@@ -16,7 +14,7 @@ Functionality | Type of Test | Justification
 --|--|--
 Show option to start KYC verification (HU001) | UI/E2E | Ensure users can see and click the verification button.
 
-### Automated testing code `kycVerification.test.js`
+#### Automated testing code `kycVerification.test.js`
 ```
 import { Builder, By, until } from "selenium-webdriver";
 
@@ -55,14 +53,14 @@ import { Builder, By, until } from "selenium-webdriver";
 })();
 
 ```
-### Test output.
+#### Test output.
 ![image](https://github.com/user-attachments/assets/ddbf5aa9-a1b0-4ccf-b48f-a67bc4cdfdf0)
 ----
 Functionality | Type of Test | Justification
 --|--|--
 Behavior when the page fails to load (HU001) | E2E/UI | Validate that an error message like 404 is displayed.
 
-### Automated testing code `ErrorPageverification.test.js`
+#### Automated testing code `ErrorPageverification.test.js`
 ```
 import { Builder, By, until } from "selenium-webdriver";
 
@@ -95,15 +93,71 @@ import { Builder, By, until } from "selenium-webdriver";
 })();
 
 ```
-### Test output.
+#### Test output.
 ![image](https://github.com/user-attachments/assets/d8959cd4-daff-424e-977c-3e7d9f27291f)
 ---
 Functionality | Type of Test | Justification
 --|--|--
 Responsive desing on mobile devices (HU001, HU002) | UI | Ensure UI elements adapt properly to mobile screens.
-________
-# Automated backend test cases.
 
+### Automated testing code `ResponsiveDesignVerification.test.js`
+```
+import { Builder, By } from "selenium-webdriver";
+import chrome from "selenium-webdriver/chrome.js";
+
+(async function verifyResponsiveDesign() {
+  let driver = await new Builder()
+    .forBrowser("chrome")
+    .setChromeOptions(new chrome.Options().windowSize({ width: 375, height: 812 })) // Tamaño de iPhone X
+    .build();
+
+  try {
+    await driver.get("https://pagui-kyc.vercel.app");
+
+    // Verificar si el texto principal es visible
+    const mainText = await driver.findElement(By.css("h1.text-2xl"));
+    const isDisplayed = await mainText.isDisplayed();
+    console.log("Main text is visible on mobile:", isDisplayed);
+
+    // Verificar el contenido del texto
+    const textContent = await mainText.getText();
+    console.log("Main text content:", textContent);
+
+    // Normalizar texto para comparación
+    const normalizeText = (text) =>
+      text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+    if (normalizeText(textContent) !== normalizeText("Bienvenido a la Experiencia Pagüi")) {
+      throw new Error(`Unexpected main text content: ${textContent}`);
+    }
+  } catch (error) {
+    console.error("Test failed:", error);
+  } finally {
+    await driver.quit();
+  }
+})();
+```
+#### Test output.
+![image](https://github.com/user-attachments/assets/ac28cfeb-fc15-4a94-801d-11d6de5eaa48)
+
+---
+## HU002
+Functionality | Type of Test | Justification
+--|--|--
+Accept terms and conditions (HU002) | E2E | Validate the full flow from display to acceptance.
+
+#### Automated testing code ``
+#### Test output.
+---
+Functionality | Type of Test | Justification
+--|--|--
+Disable "Accept" button until terms are read (HU002) | UI | Check UI logic (scroll requirement and button state).
+
+#### Automated testing code ``
+#### Test output.
+---
+## HU005
+---
 ### Documented Strategy
 Functionality | Type of Test | Justification
 --|--|--

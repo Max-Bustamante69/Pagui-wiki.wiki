@@ -67,6 +67,38 @@ El sistema de automatización de KYC se basa en dos componentes principales:
 - **Crecimiento:** Expansión de la solución para nuevos servicios de **Pagui**.  
 - **Madurez:** Consolidación de la solución como parte esencial del ecosistema de **Pagui**.  
 
+---
+# 5. Estrategia de Marketing y Ventas  
+
+## Plan de Marketing  
+
+### Público Objetivo  
+- **Usuarios técnicos**: Desarrolladores, equipos de TI o empresas que necesiten verificar datos entre servicios externos.  
+- **Casos de uso**: Validación de información en tiempo real, integración de APIs, automatización de procesos.  
+## Ventas y Distribución  
+
+### Modelo de Distribución  
+- **Opción 1 (Gratis + Donaciones)**:  
+  - Ofrecer la herramienta como código abierto y habilitar **GitHub Sponsors**.  
+  - Incluir un mensaje en el README: *"¿Te gusta el proyecto? ¡Considera apoyar con una estrella o donación!"*.  
+
+- **Opción 2 (Freemium)**:  
+  - Plan básico gratuito (límite de consultas API).  
+  - Plan premium (pago mensual) para mayor capacidad o soporte prioritario.  
+
+### Alianzas  
+- Colaborar con canales de YouTube técnicos para reviews (ej: "Midulive" o "HolaMundo").  
+- Integración con plataformas como Postman o RapidAPI (si aplica).  
+
+---
+## Estrategia de Precios  
+| Modelo          | Beneficios                          | Costo Estimado (Ejemplo) |  
+|-----------------|------------------------------------|--------------------------|  
+| **Open Source** | Acceso completo al código          | Gratis                   |  
+| **Freemium**    | 100 consultas/mes gratis           | $10/mes (plan premium)   |  
+| **Licencia**    | Uso comercial sin límites          | $99 (pago único)         |  
+
+---
 
 # 6. Finanzas
 
@@ -135,6 +167,27 @@ El sistema de automatización de KYC se basa en dos componentes principales:
 | Fase 2| Pruebas internas y ajuste del sistema.            | 1 mes          | Validación de funcionamiento.     |
 | Fase 3| Implementación en producción con Pagui.           | 2 meses        | Sistema operativo funcionando.    |
 | Fase 4| Mejora continua y soporte técnico.                | Permanente     | Expansión y soporte constante.    |
+
+---
+
+### Principales Riesgos
+| Riesgo                          | Mitigación                          |  
+|---------------------------------|------------------------------------|  
+| Cambios en APIs de terceros     | Modularizar integraciones + contratos SLAs |  
+| Aumento costos operativos       | Precios variables según consumo real |  
+| Incumplimiento normativo KYC    | Auditorías trimestrales + asesoría legal | 
+
+### Estrategia
+- **Arquitectura:** Microservicios con auto-scaling  
+- **Crecimiento:**  
+  - Año 1: 250 usuarios/mes  
+  - Año 2: 1,000 usuarios/mes (+3 APIs de verificación)  
+
+### Requerimientos Futuros
+| Recurso          | Inicial (Año 1) | Escalado (Año 2) |  
+|------------------|----------------|------------------|  
+| Servidores       | 2 instancias   | Cluster (5+ nodos)|  
+| Ancho de Banda   | 100GB/mes      | 1TB/mes          |  
 
 ---
 

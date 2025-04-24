@@ -169,9 +169,18 @@ Planning usability tests with end users (planning only, not execution):
 
 Functionality | Type of Test | Justification
 --|--|--
-[Example: Login] | Unit | Ensure validation of basic credentials
-[Example: Purchase flow] | E2E | Validate the complete user experience
-... | ... | ...
+Show option to start KYC verification (HU001) | UI/E2E | Ensure users can see and click the verification button.
+Behavior when the page fails to load (HU001) | E2E/UI | Validate that an error message like 404 is displayed.
+Responsive desing on mobile devices (HU001, HU002) | UI | Ensure UI elements adapt properly to mobile screens.
+Accept terms and conditions (HU002) | E2E | Validate the full flow from display to acceptance.
+Disable "Accept" button until terms are read (HU002) | UI | Check UI logic (scroll requirement and button state).
+Redirect to Didit after accepting terms (HU003) | Integration/ E2E | Validate the connection between frontend and Didit.
+Handle error or timeout during redirection (HU003) | E2E | Ensure a clear error message is shows if the redirection fails.
+Receive response from Didit `approved/rejected` (HU004) | Integration | Validate that the system correctly interprets external responses.
+Show collected data to the user (HU007) | E2E/UI | Verify that users can view and confir or report errores in their data.
+Show contact option after rejection (HU0011) | UI/E2E | Ensure users can contact support if verification fails.
+Store encrypted data after verification (HU0012) | unit/Backend | Test encryption logic and secure storage.
+Button to return to the main page after verification (HU0013) | UI/E2E | Check visibility and funcionality of the return button.
 
 **Recommendations:**
 

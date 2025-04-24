@@ -66,7 +66,8 @@ Test cases for the committed functionality have been designed and executed. [Use
 
 ## **. Automated Testing**
 
-Automated tests have been documented and executed. [Automated testing](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/Automated-test-cases.)
+[Go to Automated Testing](#automated-software-testing)
+
 
 ---
 

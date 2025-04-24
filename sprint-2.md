@@ -80,13 +80,23 @@ Automated tests have been documented and executed. [Automated testing](https://g
 
 Planning usability tests with end users (planning only, not execution):
 
-- Objective of the test:
+- Objective of the test: Validate end-to-end functionality, performance, and security of the KYC automation system integrating
 - User profile:
+| Role | Description | Test Focus |
+|------|-------------|------------|
+| **End User** | Pagui customers submitting documents | UI/UX, document upload success rate |
+| **Admin** | Pagui compliance team | Dashboard/reporting tools |
+| **System** | Integrated third-party APIs | API response accuracy |
+
 - Tasks to perform:
-- Metrics to evaluate:
-- Tools to be used:
-- Location and conditions:
-- Estimated test date:
+   - Upload national ID + selfie → Validate Didit response (success/failure)
+   - Test edge cases: blurred documents, low-light selfies
+   - Submit test ID numbers → Verify TusDatos.com data matching
+   - End-to-end test from frontend submission to backend processing
+- Metrics to evaluate: Performance with more than 100k users
+- Tools to be used: Mobile and desktop device
+- Location and conditions: living room and classroom
+- Estimated test date: 05-09/05/25
 
 ---
 

@@ -54,7 +54,7 @@ Here is the evidence of the ceremonies conducted during Sprint 2:
 
 ## **. Test Cases Designed and Executed**
 
-Test cases for the committed functionality have been designed and executed. Documentation is available in the respective repositories.
+Test cases for the committed functionality have been designed and executed. [User story test](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/User-story-test)
 
 ---
 
@@ -72,7 +72,7 @@ The **Usability Testing Protocol** has been planned and documented.
 
 ## **. Automated Testing**
 
-Automated tests have been documented and executed for the committed functionality.
+Automated tests have been documented and executed for the committed functionality. [Automated testing]()
 
 ---
 

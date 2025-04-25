@@ -202,10 +202,4 @@ Below is an example of the `vercel.json` file used for customizing the frontend 
 
 ---
 
-## Summary
-
-- Successful deployment of both frontend and backend on Vercel.
-- Proper configuration of environment variables for secure and functional builds.
-- Deployment history available for both projects for version control and rollback.
-- Custom deployment behavior configured via `vercel.json`.
 

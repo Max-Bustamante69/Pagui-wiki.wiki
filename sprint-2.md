@@ -71,6 +71,14 @@ Test cases for the committed functionality have been designed and executed. [Use
 
 ---
 
+## **. Application Deployment on Vercel**
+
+[Go to Automated Testing](#Application-Deployment-on-Vercel)
+
+
+---
+
+
 ##  Usability Testing Protocol
 
 Planning usability tests with end users (planning only, not execution):
@@ -134,7 +142,7 @@ This outlines the deployment process of both the frontend and backend of our app
 
 The following image shows the main Vercel dashboard, displaying both the frontend and backend deployments.
 
-![Main Vercel Panel](./b54aa85e-9963-4b44-a654-99f62ad138cd.jpg)
+![Main Vercel Panel](https://github.com/user-attachments/assets/9bc2e75a-0614-49e9-a556-4225f554f501)
 
 ---
 
@@ -142,7 +150,7 @@ The following image shows the main Vercel dashboard, displaying both the fronten
 
 The frontend dashboard provides configuration options, deployment history, and custom domain management.
 
-![Frontend Dashboard](./00fd2790-09ce-4d11-9131-33a4d7a03618.jpg)
+![Frontend Dashboard](https://github.com/user-attachments/assets/5b4c0103-9890-4743-ba3d-4801a5e8c530)
 
 ---
 
@@ -150,7 +158,7 @@ The frontend dashboard provides configuration options, deployment history, and c
 
 The backend dashboard includes environment management, build logs, and execution records for the backend project deployed on Vercel.
 
-![Backend Dashboard](./6fb5e267-cdbf-4a86-b1a3-3104be2e6266.jpg)
+![Backend Dashboard](https://github.com/user-attachments/assets/5cbeea4a-ed5b-462c-8359-c71bbb554179)
 
 ---
 
@@ -158,7 +166,7 @@ The backend dashboard includes environment management, build logs, and execution
 
 Sensitive environment variables were configured securely via Vercel's settings for the frontend project.
 
-![Frontend Environment Variables](./62feda87-4820-48fa-8ab9-f899c8b769b4.jpg)
+![Frontend Environment Variables](https://github.com/user-attachments/assets/82594507-45dc-410c-9c4d-8d005bf64d98)
 
 ---
 
@@ -166,7 +174,7 @@ Sensitive environment variables were configured securely via Vercel's settings f
 
 The backend has its own set of environment variables tailored to its specific functionality and configuration.
 
-![Backend Environment Variables](./1e1b16da-dbb7-4151-8a32-57556d2f93b0.jpg)
+![Backend Environment Variables](https://github.com/user-attachments/assets/077c848a-dad7-4c90-93f9-1a77fadc31c5)
 
 ---
 
@@ -174,7 +182,7 @@ The backend has its own set of environment variables tailored to its specific fu
 
 Backend deployment history shows the list of successful and failed builds, enabling easy rollback and debugging.
 
-![Backend Deployments](./f58cb85f-343a-4c5e-abf4-30d1c129ceb5.jpg)
+![Backend Deployments](https://github.com/user-attachments/assets/a6235870-2d54-4449-8e98-9ca445a11bea)
 
 ---
 
@@ -182,7 +190,7 @@ Backend deployment history shows the list of successful and failed builds, enabl
 
 Frontend deployment history is also available to track version changes and monitor the deployment pipeline.
 
-![Frontend Deployments](./e959ea32-0651-40af-9cec-2d24336399e7.jpg)
+![Frontend Deployments](https://github.com/user-attachments/assets/2ab86ccc-ac49-4a2c-9148-6210621afea4)
 
 ---
 
@@ -190,7 +198,7 @@ Frontend deployment history is also available to track version changes and monit
 
 Below is an example of the `vercel.json` file used for customizing the frontend deployment. It includes routing rules, cache configurations, rewrites, and more.
 
-![vercel.json Example](./a59bced7-6f0e-497c-bc62-ac0e2d26a753.jpg)
+![vercel.json Example](https://github.com/user-attachments/assets/b99af05d-8054-4e9a-b2bb-b99a1a94cb1b)
 
 ---
 

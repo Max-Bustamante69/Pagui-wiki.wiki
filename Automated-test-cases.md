@@ -433,3 +433,14 @@ Error process.
 Success process.
 
 ![image](https://github.com/user-attachments/assets/2ad8afae-4ef4-4019-929b-0ec9b00653ba)
+
+## Tools
+Automated testing is currently being carried out using the following tools:
+
+- **Selenium**: Used for automating web browser interactions.
+
+- **WebDriver**: Works with Selenium to control browser behavior.
+
+- **ESLint**: Applied for static code analysis to maintain code quality and consistency in JavaScript.
+
+- **pytest** Used for writing and running test cases in Python.

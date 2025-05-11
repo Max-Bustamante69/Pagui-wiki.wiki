@@ -1,6 +1,6 @@
----
-
 ## Evaluated Items
+
+***
 
 * **Software product** with the committed functionality.
 

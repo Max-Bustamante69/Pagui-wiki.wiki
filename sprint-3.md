@@ -1,10 +1,4 @@
-A continuación, te presento un ejemplo de plantilla en formato Markdown que puedes utilizar para documentar el sprint, adaptado al ejemplo que proporcionaste:
-
----
-
-# Sprint 3 - Entrega 4
-
-En este documento se detallan los ítems evaluables, entregables y actividades que se deben completar para el Sprint 3.
+# Sprint 3 
 
 ---
 
@@ -12,7 +6,7 @@ En este documento se detallan los ítems evaluables, entregables y actividades q
 
 * **Producto software** con la funcionalidad comprometida.
 * **Actualización de los documentos** de entregas pasadas (solo si se considera necesario).
-* **Backlog al día** (¡Es necesario ir cerrando los Sprints!).
+* **Backlog al día**.
 * **Evidencias de las ceremonias** realizadas.
 * **Casos de pruebas** diseñados y ejecutados para el sprint actual.
 * **Pruebas Automáticas de Software**, cubriendo al menos tres de los requisitos más importantes nuevos.
@@ -22,17 +16,6 @@ En este documento se detallan los ítems evaluables, entregables y actividades q
 * **Despliegue de la Aplicación.**
 * **Sustentación** (para clientes y para los profesores).
 
-> **Nota:** Recuerden actualizar los enlaces de los repositorios en caso de que hayan cambiado y dar permisos al profesor del curso.
-
----
-
-## Peso en la Nota
-
-* **Plan de Negocios y backlog actualizado:** 0,5
-* **Resultados Pruebas de Usabilidad y pruebas automáticas:** 1,0
-* **Manual de Usuario:** 1,0
-* **Despliegue de la Aplicación y funcionalidad:** 2,5
-
 ---
 
 ## Detalle de Entregables
@@ -40,8 +23,6 @@ En este documento se detallan los ítems evaluables, entregables y actividades q
 ### 1. Segunda Versión del Plan de Negocios
 
 * **Actualización del Plan de Negocios:**
-  Se debe actualizar el documento en la Wiki conforme al “Esquema del Plan de Negocio”.
-  **Particularmente, completar:**
 
   * **8. Riesgos y Contingencias.**
   * **9. Conclusión - Viabilidad del Proyecto.**
@@ -102,31 +83,3 @@ En este documento se detallan los ítems evaluables, entregables y actividades q
   * Actualizar el enlace en el README del repositorio.
 
 ---
-
-### 5. Sustentación
-
-* **Obligatoriedad:**
-  La sustentación es obligatoria para todos los integrantes.
-  La ausencia de sustentación por parte de algún integrante implicará una nota de 0,0 para el sprint.
-
-#### Para el Cliente
-
-* **Review Convencional:**
-  Se debe presentar:
-
-  * El **sprint goal**.
-  * Los avances conseguidos.
-  * Las deudas o elementos prometidos que quedaron pendientes.
-
-#### Para el Profesor
-
-* **Presentaciones Resumidas:**
-
-  * **Plan de Negocios:** Resumen de la actualización del plan de negocios.
-  * **Resultados Pruebas de Usabilidad:** Resumen de los resultados obtenidos en las pruebas.
-  * **Manual de Usuario:** Resumen y puntos claves del manual.
-  * **Despliegue:** Resumen del proceso de despliegue y demostración de la aplicación ejecutándose en la nube.
-
----
-
-Puedes copiar y pegar este contenido en tu Wiki para el sprint correspondiente y rellenar cada sección con la información específica y actualizada de tu proyecto. ¡Mucho éxito con la entrega!

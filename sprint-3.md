@@ -1,5 +1,3 @@
-# Deliverables
-
 ---
 
 ## Evaluated Items

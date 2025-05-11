@@ -7,6 +7,7 @@
 * **Software product** with the committed functionality.
 * **Updated documents** from previous deliveries.
 The documents are already up to date in the sections of the previous sprints
+
 [Go to Sprint 1](Sprint%201)   
 [Go to Sprint 2](Sprint%202)
 

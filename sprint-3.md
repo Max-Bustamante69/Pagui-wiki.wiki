@@ -1,85 +1,85 @@
-# Sprint 3 
+# Sprint 3
 
 ---
 
-## Ítems Evaluables
+## Evaluated Items
 
-* **Producto software** con la funcionalidad comprometida.
-* **Actualización de los documentos** de entregas pasadas (solo si se considera necesario).
-* **Backlog al día**.
-* **Evidencias de las ceremonias** realizadas.
-* **Casos de pruebas** diseñados y ejecutados para el sprint actual.
-* **Pruebas Automáticas de Software**, cubriendo al menos tres de los requisitos más importantes nuevos.
-* **Versión final del Plan de Negocios.**
-* **Resultados Pruebas de Usabilidad** (ej. uso de Lighthouse y pruebas del protocolo).
-* **Manual de Usuario.**
-* **Despliegue de la Aplicación.**
-* **Sustentación** (para clientes y para los profesores).
-
----
-
-## Detalle de Entregables
-
-### 1. Segunda Versión del Plan de Negocios
-
-* **Actualización del Plan de Negocios:**
-
-  * **8. Riesgos y Contingencias.**
-  * **9. Conclusión - Viabilidad del Proyecto.**
-
-* **Backlog Actualizado:**
-  Revisar y cerrar las historias/ítems de sprint, asegurando que el backlog refleje el estado actual del proyecto.
+* **Software product** with the committed functionality.
+* **Updated documents** from previous deliveries (only if necessary).
+* **Up-to-date backlog.**
+* **Evidence of the ceremonies** carried out.
+* **Test cases** designed and executed for the current sprint.
+* **Automated Software Testing**, covering at least three of the most important new requirements.
+* **Final version of the Business Plan.**
+* **Usability Testing Results** (e.g., using Lighthouse and protocol-based tests).
+* **User Manual.**
+* **Application Deployment.**
+* **Presentation** (for clients and professors).
 
 ---
 
-### 2. Resultados Pruebas de Usabilidad
+## Deliverables Breakdown
 
-* **Ejecución de Pruebas:**
-  Realizar pruebas de usabilidad con los usuarios finales, apoyándose en el “Protocolo Pruebas de Usabilidad” definido en Sprint 2.
+### 1. Second Version of the Business Plan
 
-* **Documentación:**
-  Registrar en la Wiki:
+* **Business Plan Update:**
 
-  * El proceso de las pruebas.
-  * Los resultados obtenidos.
-  * Cualquier feedback relevante de los usuarios.
+  * **8. Risks and Contingencies.**
+  * **9. Conclusion – Project Feasibility.**
 
-* **Acciones Derivadas:**
-
-  * **Ajustes a la interfaz:** Si se identifican cambios sencillos, aplicarlos antes de la entrega final.
-  * Si los ajustes son complejos, planificarlos como nuevas historias de usuario para un hipotético Sprint 4.
-
-* **Pruebas del Lado del Desarrollador:**
-  Actualizar y ejecutar pruebas de usabilidad o rendimiento específicas del desarrollador, en caso de ser necesario.
+* **Updated Backlog:**
+  Review and close the sprint stories/items, ensuring the backlog accurately reflects the current state of the project.
 
 ---
 
-### 3. Manual de Usuario
+### 2. Usability Testing Results
 
-* **Contenido:**
-  Documentar la aplicación y explicar su uso para cada tipo de usuario final.
+* **Test Execution:**
+  Conduct usability tests with end users, based on the “Usability Testing Protocol” defined in Sprint 2.
 
-* **Formatos Aceptados:**
+* **Documentation:**
+  Record in the Wiki:
 
-  * Documento escrito (formato Markdown, PDF, etc.).
+  * The testing process.
+  * The results obtained.
+  * Any relevant feedback from users.
+
+* **Derived Actions:**
+
+  * **Interface Adjustments:** If simple changes are identified, implement them before the final delivery.
+  * If changes are complex, plan them as new user stories for a hypothetical Sprint 4.
+
+* **Developer-Side Testing:**
+  Update and execute usability or performance tests from the developer's perspective, if necessary.
+
+---
+
+### 3. User Manual
+
+* **Content:**
+  Document the application and explain how to use it for each type of end user.
+
+* **Accepted Formats:**
+
+  * Written document (Markdown, PDF, etc.).
   * Video tutorial.
-  * Integrado en la interfaz gráfica de la aplicación (si se opta por esta alternativa, se debe garantizar que el contenido sea completo e ilustrativo).
+  * Embedded in the application's graphical interface (if this alternative is chosen, the content must be complete and illustrative).
 
-* **Elementos Gráficos:**
-  Incluir capturas de pantalla, diagramas o videos que faciliten la comprensión y el uso de la aplicación.
+* **Visual Elements:**
+  Include screenshots, diagrams, or videos that help users understand and navigate the application.
 
-> **Importante:** Este manual se entregará a los clientes, por lo que debe ser claro y completo.
+> **Important:** This manual will be delivered to the clients, so it must be clear and comprehensive.
 
 ---
 
-### 4. Despliegue de la Aplicación
+### 4. Application Deployment
 
-* **Nube Pública:**
-  La aplicación debe estar desplegada en una nube pública, ya sea de forma manual o automática.
+* **Public Cloud:**
+  The application must be deployed on a public cloud, either manually or automatically.
 
-* **Enlaces y Accesos:**
+* **Links and Access:**
 
-  * Adjuntar el enlace a la aplicación en la Wiki.
-  * Actualizar el enlace en el README del repositorio.
+  * Attach the application link in the Wiki.
+  * Update the link in the repository's README file.
 
 ---

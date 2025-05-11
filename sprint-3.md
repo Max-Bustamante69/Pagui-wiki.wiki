@@ -1,11 +1,15 @@
-# Sprint 3
+# Sprint 3 Deliverables
 
 ---
 
 ## Evaluated Items
 
 * **Software product** with the committed functionality.
-* **Updated documents** from previous deliveries (only if necessary).
+* **Updated documents** from previous deliveries.
+The documents are already up to date in the sections of the previous sprints
+[Go to Sprint 1](Sprint%201)
+[Go to Sprint 2](Sprint%202)
+
 * **Up-to-date backlog.**
 * **Evidence of the ceremonies** carried out.
 * **Test cases** designed and executed for the current sprint.

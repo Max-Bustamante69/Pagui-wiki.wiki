@@ -6,6 +6,8 @@
 
 * **Software product** with the committed functionality.
 
+***
+
 * **Updated documents** from previous deliveries.
 
 The documents are already up to date in the sections of the previous sprints
@@ -13,15 +15,45 @@ The documents are already up to date in the sections of the previous sprints
 [Go to Sprint 1](Sprint%201)   
 [Go to Sprint 2](Sprint%202)
 
+
+***
+
 * **Up-to-date backlog.**
+
+***
+
 * **Evidence of the ceremonies** carried out.
+
+***
+
 * **Test cases** designed and executed for the current sprint.
+
+***
+
 * **Automated Software Testing**, covering at least three of the most important new requirements.
+
+***
+
 * **Final version of the Business Plan.**
+
+***
+
 * **Usability Testing Results** (e.g., using Lighthouse and protocol-based tests).
+
+***
+
 * **User Manual.**
+
+***
+
 * **Application Deployment.**
+
+***
+
 * **Presentation** (for clients and professors).
+
+***
+
 
 ---
 

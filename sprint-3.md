@@ -57,7 +57,7 @@ link : https://pagui-kyc.vercel.app/
 
 ## Deliverables Breakdown
 
-### 1. Second Version of the Business Plan
+# 1. Second Version of the Business Plan
 
 * **Business Plan Update:**
 
@@ -69,7 +69,7 @@ link : https://pagui-kyc.vercel.app/
 
 ---
 
-### 2. Usability Testing Results
+# 2. Usability Testing Results
 
 * **Test Execution:**
   Conduct usability tests with end users, based on the [Usability Testing Protocol](https://eafit.sharepoint.com/:w:/s/PAGUI-PROYECTOINT.II2025-1/EdOBJq3EmH1App8h86i47L4Bk9tsq1c6TqyX1Hm_eTliHA?e=CIwU1O) defined in Sprint 2.
@@ -79,7 +79,7 @@ link : https://pagui-kyc.vercel.app/
 
 ---
 
-### 3. User Manual
+# 3. User Manual
 
 * **Content:**
 

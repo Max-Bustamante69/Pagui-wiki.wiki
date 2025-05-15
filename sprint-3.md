@@ -73,7 +73,7 @@ The documents are already up to date in the sections of the previous sprints
   Conduct usability tests with end users, based on the [Usability Testing Protocol](https://eafit.sharepoint.com/:w:/s/PAGUI-PROYECTOINT.II2025-1/EdOBJq3EmH1App8h86i47L4Bk9tsq1c6TqyX1Hm_eTliHA?e=CIwU1O) defined in Sprint 2.
 
 * **Documentation:**
-  [Usability Testing Report - May 14]()
+  [Usability Testing Report - May 14](https://github.com/Max-Bustamante69/Pagui-wiki/wiki/Usability-Testing)
 
 ---
 

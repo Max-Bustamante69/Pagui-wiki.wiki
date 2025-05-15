@@ -4,6 +4,8 @@
 
 * **Software product** with the committed functionality.
 
+https://pagui-kyc.vercel.app/
+
 ***
 
 * **Updated documents** from previous deliveries.

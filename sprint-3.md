@@ -51,12 +51,6 @@ The documents are already up to date in the sections of the previous sprints
 * **Application Deployment.**
 
 ***
-
-* **Presentation** (for clients and professors).
-
-***
-
-
 ---
 
 ## Deliverables Breakdown

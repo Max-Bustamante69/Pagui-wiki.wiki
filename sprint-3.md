@@ -17,7 +17,7 @@ The documents are already up to date in the sections of the previous sprints
 ***
 
 * **Up-to-date backlog.**
-
+[Go to Backlog](Backlog)   
 ***
 
 * **Evidence of the ceremonies** carried out.

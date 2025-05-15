@@ -47,7 +47,7 @@ The documents are already up to date in the sections of the previous sprints
 ***
 
 * **User Manual.**
- [PDF](https://github.com/Max-Bustamante69/Pagui-wiki/blob/7446e26c4afcb753c7e3778c4b64f0b561669749/Manual%20de%20Pagui%20PDF.pdf)
+ [PDF](https://github.com/Max-Bustamante69/Pagui-wiki/blob/5cf75ac7d3e0f0e46b2fd9ec89177dc4397345c2/Manual%20de%20Pagui%20PDF.pdf)
 
 ***
 

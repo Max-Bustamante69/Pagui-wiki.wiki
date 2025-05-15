@@ -32,7 +32,7 @@ The documents are already up to date in the sections of the previous sprints
 
 ***
 
-* **Automated Software Testing**, covering at least three of the most important new requirements.
+* **Automated software testing**, covering at least three of the most important new requirements worked out in the shared link.
 
 ***
 

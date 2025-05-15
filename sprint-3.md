@@ -53,6 +53,7 @@ The documents are already up to date in the sections of the previous sprints
 
 ***
 ---
+link : https://pagui-kyc.vercel.app/
 
 ## Deliverables Breakdown
 
@@ -90,14 +91,74 @@ Video Tutorial
 
 ---
 
-### 4. Application Deployment
+# Application Deployment on Vercel
 
-* **Public Cloud:**
-  The application must be deployed on a public cloud, either manually or automatically.
-
-* **Links and Access:**
-
-  * Attach the application link in the Wiki.
-  * Update the link in the repository's README file.
+This outlines the deployment process of both the frontend and backend of our application using **[Vercel](https://vercel.com/)**.
 
 ---
+
+
+##  Vercel Project Overview
+
+The following image shows the main Vercel dashboard, displaying both the frontend and backend deployments.
+
+![Main Vercel Panel](https://github.com/user-attachments/assets/9bc2e75a-0614-49e9-a556-4225f554f501)
+
+---
+
+## 2️ Frontend Dashboard
+
+The frontend dashboard provides configuration options, deployment history, and custom domain management.
+
+![Frontend Dashboard](https://github.com/user-attachments/assets/5b4c0103-9890-4743-ba3d-4801a5e8c530)
+
+---
+
+## 3️ Backend Dashboard
+
+The backend dashboard includes environment management, build logs, and execution records for the backend project deployed on Vercel.
+
+![Backend Dashboard](https://github.com/user-attachments/assets/5cbeea4a-ed5b-462c-8359-c71bbb554179)
+
+---
+
+## 4️ Environment Variables (Frontend)
+
+Sensitive environment variables were configured securely via Vercel's settings for the frontend project.
+
+![Frontend Environment Variables](https://github.com/user-attachments/assets/82594507-45dc-410c-9c4d-8d005bf64d98)
+
+---
+
+## 5️ Environment Variables (Backend)
+
+The backend has its own set of environment variables tailored to its specific functionality and configuration.
+
+![Backend Environment Variables](https://github.com/user-attachments/assets/077c848a-dad7-4c90-93f9-1a77fadc31c5)
+
+---
+
+## 6️ Deployment History (Backend)
+
+Backend deployment history shows the list of successful and failed builds, enabling easy rollback and debugging.
+
+![Backend Deployments](https://github.com/user-attachments/assets/a6235870-2d54-4449-8e98-9ca445a11bea)
+
+---
+
+## 7️ Deployment History (Frontend)
+
+Frontend deployment history is also available to track version changes and monitor the deployment pipeline.
+
+![Frontend Deployments](https://github.com/user-attachments/assets/2ab86ccc-ac49-4a2c-9148-6210621afea4)
+
+---
+
+## 8️ `vercel.json` File Example
+
+Below is an example of the `vercel.json` file used for customizing the frontend deployment. It includes routing rules, cache configurations, rewrites, and more.
+
+![vercel.json Example](https://github.com/user-attachments/assets/b99af05d-8054-4e9a-b2bb-b99a1a94cb1b)
+
+---
+

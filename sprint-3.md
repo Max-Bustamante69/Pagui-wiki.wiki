@@ -4,7 +4,7 @@
 
 * **Software product** with the committed functionality.
 
-https://pagui-kyc.vercel.app/
+ link : https://pagui-kyc.vercel.app/
 
 ***
 

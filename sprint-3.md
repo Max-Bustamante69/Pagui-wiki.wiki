@@ -37,7 +37,8 @@ The documents are already up to date in the sections of the previous sprints
 ***
 
 * **Final version of the Business Plan.**
-[Go to Business plan](Business plan)  
+
+[Go to Businessplan](Business plan)  
 ***
 
 * **Usability Testing Results** (e.g., using Lighthouse and protocol-based tests).

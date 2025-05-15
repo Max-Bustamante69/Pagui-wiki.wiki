@@ -22,6 +22,8 @@ The documents are already up to date in the sections of the previous sprints
 ***
 
 * **Evidence of the ceremonies** carried out.
+![WhatsApp Image 2025-05-12 at 19 40 52_2263d186](https://github.com/user-attachments/assets/d23fdf84-c2d1-4c47-9285-daef955ac4f9)
+![WhatsApp Image 2025-05-12 at 19 35 16_ef764cdc](https://github.com/user-attachments/assets/a1c59ffc-a14c-40cd-a224-e5e6cacda6dc)
 
 ***
 

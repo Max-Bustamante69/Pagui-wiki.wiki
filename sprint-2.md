@@ -45,8 +45,7 @@ The backlog has been updated with user stories written in Gherkin format.
 ## **. Ceremony Evidence**
 
 Here is the evidence of the ceremonies conducted during Sprint 2:
-
-![Ceremony Evidence 1](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)  
+  
 ![Ceremony Evidence 2](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)  
 ![Ceremony Evidence 3](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
 

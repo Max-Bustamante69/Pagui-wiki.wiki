@@ -23,10 +23,7 @@ The documents are already up to date in the sections of the previous sprints
 
 * **Evidence of the ceremonies** carried out.
 ![WhatsApp Image 2025-05-12 at 19 40 52_2263d186](https://github.com/user-attachments/assets/d23fdf84-c2d1-4c47-9285-daef955ac4f9)
-![WhatsApp Image 2025-05-12 at 19 35 16_ef764cdc](https://github.com/user-attachments/assets/a1c59ffc-a14c-40cd-a224-e5e6cacda6dc)
 ![Ceremony Evidence 1](https://github.com/user-attachments/assets/7b1cd052-585e-4121-a03e-7c96bd0b3946)  
-![Ceremony Evidence 2](https://github.com/user-attachments/assets/d81a5e02-d935-4217-b655-20b3b36cd3b4)  
-![Ceremony Evidence 3](https://github.com/user-attachments/assets/31d2d8b9-860a-45dd-b5a3-80339ad801ff)
 ![image](https://github.com/user-attachments/assets/d0632e4d-f5e3-405d-bb09-5cfa807b0fd3)
 
 ***

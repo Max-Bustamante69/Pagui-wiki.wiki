@@ -55,7 +55,6 @@ The documents are already up to date in the sections of the previous sprints
 
 ***
 ---
-link : https://pagui-kyc.vercel.app/
 
 ## Deliverables Breakdown
 

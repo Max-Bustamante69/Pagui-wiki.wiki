@@ -83,16 +83,15 @@ The documents are already up to date in the sections of the previous sprints
 * **Content:**
   Document the application and explain how to use it for each type of end user.
 
+ [User manual documentation](https://github.com/Max-Bustamante69/Pagui-wiki/blob/7446e26c4afcb753c7e3778c4b64f0b561669749/Manual%20de%20Pagui%20PDF.pdf)
+
+
 * **Accepted Formats:**
 
   * Written document (Markdown, PDF, etc.).
   * Video tutorial.
   * Embedded in the application's graphical interface (if this alternative is chosen, the content must be complete and illustrative).
 
-* **Visual Elements:**
-  Include screenshots, diagrams, or videos that help users understand and navigate the application.
-
-> **Important:** This manual will be delivered to the clients, so it must be clear and comprehensive.
 
 ---
 

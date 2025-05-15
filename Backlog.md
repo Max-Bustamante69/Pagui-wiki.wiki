@@ -1,7 +1,7 @@
 Claro, aquí tienes la traducción al inglés con el mismo formato:
 
 ---
-#Updated global view of the Backlog 
+# Updated global view of the Backlog 
 ![image](https://github.com/user-attachments/assets/47b29639-6914-41da-8381-6a939e47c679)
 
 # Global View of the Backlog  
